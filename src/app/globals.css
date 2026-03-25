@@ -1,0 +1,566 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ============================================
+   DEDOTTO.ai - Global Styles
+   ============================================ */
+
+:root {
+  --primary-green: #10B981;
+  --accent-orange: #F97316;
+  --bg-light: #F9FAFB;
+  --text-dark: #111827;
+  --text-muted: #6B7280;
+}
+
+body {
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  background-color: var(--bg-light);
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* ============================================
+   Focus States
+   ============================================ */
+
+.focus-green:focus-within {
+  box-shadow: 0 0 0 4px rgba(16, 185, 129, 0.1);
+  border-color: var(--primary-green) !important;
+}
+
+/* ============================================
+   Buttons
+   ============================================ */
+
+.btn-primary {
+  @apply bg-[#10B981] hover:bg-[#059669] text-white font-bold py-4 px-6 rounded-xl transition-all active:scale-[0.98];
+}
+
+.btn-secondary {
+  @apply bg-[#F97316] hover:bg-[#EA580C] text-white font-bold py-4 px-6 rounded-xl transition-all active:scale-[0.98];
+}
+
+.btn-shadow {
+  box-shadow: 0 4px 6px -1px rgba(249, 115, 22, 0.2), 0 2px 4px -2px rgba(249, 115, 22, 0.1);
+}
+
+/* ============================================
+   Upload Zone
+   ============================================ */
+
+.dashed-border {
+  border: 2px dashed #D1D5DB;
+  border-radius: 1.5rem;
+}
+
+.dashed-border:hover {
+  border-color: var(--primary-green);
+}
+
+/* ============================================
+   Income Selector
+   ============================================ */
+
+.income-option input:checked + div {
+  background-color: #ECFDF5;
+  border-color: var(--primary-green);
+  color: #065F46;
+  font-weight: 600;
+}
+
+/* ============================================
+   Animations
+   ============================================ */
+
+.fade-in {
+  animation: fadeIn 0.5s ease-out forwards;
+}
+
+.fade-in-up {
+  animation: fadeInUp 0.4s ease-out forwards;
+}
+
+.scale-in {
+  animation: scaleIn 0.3s ease-out forwards;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes scaleIn {
+  from { opacity: 0; transform: scale(0.9); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+.stagger-1 { animation-delay: 0.1s; }
+.stagger-2 { animation-delay: 0.2s; }
+.stagger-3 { animation-delay: 0.3s; }
+
+/* ============================================
+   WOW Spectacular Animations
+   ============================================ */
+
+/* Gradient Text Animation */
+@keyframes gradientFlow {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+.text-animate-gradient {
+  background: linear-gradient(-45deg, #10B981, #F97316, #059669, #ea580c);
+  background-size: 300% 300%;
+  animation: gradientFlow 5s ease infinite;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Wave Letter Animation */
+@keyframes waveLetter {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+
+.letter-wave span {
+  display: inline-block;
+  animation: waveLetter 2s ease-in-out infinite;
+}
+
+/* Float Particles Background */
+.bg-particles {
+  position: fixed;
+  top: 0; left: 0; width: 100%; height: 100%;
+  z-index: -1;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.particle {
+  position: absolute;
+  background: radial-gradient(circle, rgba(16, 185, 129, 0.1) 0%, rgba(249, 115, 22, 0.05) 100%);
+  border-radius: 50%;
+  animation: float 20s infinite linear;
+}
+
+@keyframes float {
+  0% { transform: translate(0, 0) rotate(0deg); opacity: 0; }
+  20% { opacity: 0.5; }
+  80% { opacity: 0.5; }
+  100% { transform: translate(100px, -1000px) rotate(360deg); opacity: 0; }
+}
+
+/* CTA Pulse Glow */
+@keyframes continuousGlow {
+  0%, 100% { box-shadow: 0 0 20px rgba(249, 115, 22, 0.4); }
+  50% { box-shadow: 0 0 40px rgba(249, 115, 22, 0.8), 0 0 0 10px rgba(249, 115, 22, 0.1); }
+}
+
+.cta-pulse {
+  animation: continuousGlow 3s infinite ease-in-out;
+}
+
+/* 3D Card Flip Reveal */
+.perspective-1000 {
+  perspective: 1000px;
+}
+
+.card-flip-reveal {
+  opacity: 0;
+  transform: rotateY(-20deg) translateY(30px);
+  transition: all 0.8s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.card-flip-reveal.visible {
+  opacity: 1;
+  transform: rotateY(0) translateY(0);
+}
+
+/* Connection Line Animation */
+.connection-line {
+  position: absolute;
+  top: 50%;
+  height: 2px;
+  background: linear-gradient(to right, #10B981, #F97316);
+  width: 0;
+  transition: width 1.5s ease-in-out;
+  z-index: -1;
+}
+
+/* Slow Rotation */
+.rotate-slow {
+  animation: rotateSlow 8s linear infinite;
+}
+
+@keyframes rotateSlow {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+/* Ripple Button Effect */
+.ripple-btn {
+  position: relative;
+  overflow: hidden;
+}
+
+.ripple-btn::after {
+  content: "";
+  position: absolute;
+  background: rgba(255, 255, 255, 0.3);
+  border-radius: 50%;
+  width: 100px;
+  height: 100px;
+  transform: scale(0);
+  opacity: 0;
+  pointer-events: none;
+  transition: transform 0.5s, opacity 1s;
+}
+
+.ripple-btn:active::after {
+  transform: scale(4);
+  opacity: 1;
+  transition: 0s;
+}
+
+/* Counter Animation Helper */
+.counter-value {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Underline Animation for Nav */
+.nav-link-animated {
+  position: relative;
+}
+
+.nav-link-animated::after {
+  content: '';
+  position: absolute;
+  width: 0;
+  height: 2px;
+  background-color: #10B981;
+  left: 0;
+  bottom: -4px;
+  transition: width 0.3s ease;
+}
+
+.nav-link-animated:hover::after {
+  width: 100%;
+}
+
+/* Progress Bar Fill Animation */
+.progress-fill {
+  transition: width 0.5s ease-out;
+}
+
+/* ============================================
+   Payment Modal
+   ============================================ */
+
+.modal-overlay {
+  background: rgba(0, 0, 0, 0.5);
+  backdrop-filter: blur(4px);
+}
+
+.loading-spinner {
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+/* ============================================
+   Safe Area (iOS)
+   ============================================ */
+
+.safe-area-bottom {
+  padding-bottom: env(safe-area-inset-bottom);
+}
+
+/* ============================================
+   Accordion
+   ============================================ */
+
+details summary::-webkit-details-marker {
+  display: none;
+}
+
+details[open] .chevron {
+  transform: rotate(180deg);
+}
+
+/* ============================================
+   Scrollbar Hide
+   ============================================ */
+
+.hide-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.hide-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* ============================================
+   Chi Siamo Page Animations
+   ============================================ */
+
+/* Glass Navigation */
+.glass-nav {
+  background: rgba(255, 255, 255, 0.8);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(0,0,0,0.05);
+}
+
+/* Hero Gradient Background */
+.hero-gradient {
+  background: radial-gradient(circle at top right, rgba(249, 115, 22, 0.08), transparent 60%),
+              radial-gradient(circle at bottom left, rgba(16, 185, 129, 0.08), transparent 60%);
+}
+
+/* Word Wave Animation */
+@keyframes wordWave {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-6px); }
+}
+
+.word-wave {
+  display: inline-block;
+  animation: wordWave 2s ease-in-out infinite;
+}
+
+/* Elastic Scale Animation */
+@keyframes elasticScale {
+  0% { transform: scale(0); opacity: 0; }
+  70% { transform: scale(1.1); opacity: 1; }
+  100% { transform: scale(1); opacity: 1; }
+}
+
+.animate-elastic-scale {
+  animation: elasticScale 1.2s cubic-bezier(0.34, 1.56, 0.64, 1) forwards;
+}
+
+/* Slide In Left */
+@keyframes slideInLeft {
+  from { transform: translateX(-50px); opacity: 0; }
+  to { transform: translateX(0); opacity: 1; }
+}
+
+.animate-slide-left {
+  animation: slideInLeft 1s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+/* Slide In Right */
+@keyframes slideInRight {
+  from { transform: translateX(30px); opacity: 0; }
+  to { transform: translateX(0); opacity: 1; }
+}
+
+.animate-slide-right {
+  opacity: 0;
+  animation: slideInRight 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+/* 3D Flip Animation */
+@keyframes flipIn3D {
+  from {
+    transform: rotateY(90deg);
+    opacity: 0;
+  }
+  to {
+    transform: rotateY(0deg);
+    opacity: 1;
+  }
+}
+
+.animate-flip-3d {
+  opacity: 0;
+  animation: flipIn3D 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-flip-3d.is-visible {
+  opacity: 1;
+}
+
+/* Bounce In Animation */
+@keyframes bounceIn {
+  0% { transform: scale(0); }
+  60% { transform: scale(1.2); }
+  100% { transform: scale(1); }
+}
+
+.animate-bounce-in {
+  animation: bounceIn 0.6s cubic-bezier(0.34, 1.56, 0.64, 1) forwards;
+}
+
+/* Timeline Line Animation */
+.timeline-line-animated {
+  height: 0;
+  transition: height 2s ease-out;
+}
+
+.timeline-line-animated.is-visible {
+  height: 100%;
+}
+
+/* Team Card Hover Effects */
+.team-card .avatar {
+  transition: all 0.7s ease;
+}
+
+.team-card:hover .avatar {
+  filter: grayscale(0);
+  transform: scale(1.1);
+}
+
+.team-card .info-text {
+  transition: all 0.4s ease;
+}
+
+.team-card:hover .info-text {
+  opacity: 1 !important;
+  transform: translateX(5px);
+}
+
+/* Award Logo Hover Effects */
+.award-logo {
+  transition: all 0.4s ease;
+  filter: grayscale(1) opacity(0.5);
+}
+
+.award-logo:hover {
+  filter: grayscale(0) opacity(1);
+  transform: translateY(-5px) scale(1.05);
+}
+
+/* Social Icon Hover */
+.social-icon {
+  transition: all 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+.social-icon:hover {
+  transform: scale(1.2) rotate(8deg);
+}
+
+/* Animation Delays */
+.delay-1 { animation-delay: 0.1s; }
+.delay-2 { animation-delay: 0.2s; }
+.delay-3 { animation-delay: 0.3s; }
+.delay-4 { animation-delay: 0.4s; }
+.delay-5 { animation-delay: 0.5s; }
+
+/* ============================================
+   Pricing Page Animations
+   ============================================ */
+
+/* Pop In Animation */
+@keyframes popIn {
+  0% { transform: scale(0.8); opacity: 0; }
+  70% { transform: scale(1.05); opacity: 1; }
+  100% { transform: scale(1); opacity: 1; }
+}
+
+.animate-pop-in {
+  animation: popIn 0.6s cubic-bezier(0.34, 1.56, 0.64, 1) forwards;
+}
+
+/* Flip In X Animation */
+@keyframes flipInX {
+  0% { transform: perspective(1000px) rotateX(-90deg); opacity: 0; }
+  100% { transform: perspective(1000px) rotateX(0deg); opacity: 1; }
+}
+
+.animate-flip-in {
+  animation: flipInX 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+  opacity: 0;
+}
+
+/* Pro Card Glow Pulse */
+@keyframes glowPulsePro {
+  0% { box-shadow: 0 0 0 0 rgba(249, 115, 22, 0.4); border-color: rgba(249, 115, 22, 0.5); }
+  50% { box-shadow: 0 0 20px 5px rgba(249, 115, 22, 0.2); border-color: rgba(249, 115, 22, 1); }
+  100% { box-shadow: 0 0 0 0 rgba(249, 115, 22, 0.4); border-color: rgba(249, 115, 22, 0.5); }
+}
+
+.animate-glow-pro {
+  animation: glowPulsePro 3s infinite ease-in-out;
+}
+
+/* Badge Bounce Animation */
+@keyframes badgeBounce {
+  0%, 100% { transform: translateX(-50%) translateY(0); }
+  50% { transform: translateX(-50%) translateY(-10px); }
+}
+
+.animate-badge-bounce {
+  animation: badgeBounce 2s infinite ease-in-out;
+}
+
+/* Scale Bounce for Icons */
+@keyframes scaleBounce {
+  0% { transform: scale(0); }
+  80% { transform: scale(1.2); }
+  100% { transform: scale(1); }
+}
+
+.animate-scale-bounce {
+  animation: scaleBounce 0.5s cubic-bezier(0.34, 1.56, 0.64, 1) forwards;
+}
+
+/* Rotate Shield Animation */
+@keyframes rotateShield {
+  0% { transform: rotate(0deg); }
+  25% { transform: rotate(10deg); }
+  75% { transform: rotate(-10deg); }
+  100% { transform: rotate(0deg); }
+}
+
+.animate-rotate-shield {
+  animation: rotateShield 4s infinite ease-in-out;
+}
+
+/* Accordion Styles */
+.accordion-content {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.4s cubic-bezier(0.4, 0, 0.2, 1), padding 0.4s ease;
+}
+
+.accordion-item.active .accordion-content {
+  max-height: 300px;
+}
+
+.accordion-item.active .accordion-chevron {
+  transform: rotate(180deg);
+}
+
+/* Link Underline Effect */
+.link-underline {
+  position: relative;
+}
+
+.link-underline::after {
+  content: '';
+  position: absolute;
+  bottom: -2px;
+  left: 0;
+  width: 0;
+  height: 1.5px;
+  background-color: #F97316;
+  transition: width 0.3s ease-out;
+}
+
+.link-underline:hover::after {
+  width: 100%;
+}

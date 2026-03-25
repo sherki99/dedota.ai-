@@ -1,0 +1,61 @@
+// DEDOTTO.ai - Prisma Schema
+// Database: Supabase PostgreSQL
+// Learn more: https://pris.ly/d/prisma-schema
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+model User {
+  id            String   @id @default(cuid())
+  email         String   @unique
+  supabaseId    String   @unique @map("supabase_id")
+  createdAt     DateTime @default(now()) @map("created_at")
+  updatedAt     DateTime @updatedAt @map("updated_at")
+  gdprConsent   Boolean  @default(false) @map("gdpr_consent")
+  reminderOptIn Boolean  @default(true) @map("reminder_opt_in")
+  scans         Scan[]
+
+  // Indexes for common queries
+  @@index([email])
+  @@index([createdAt])
+  @@map("users")
+}
+
+model Scan {
+  id                 String    @id @default(cuid())
+  userId             String    @map("user_id")
+  user               User      @relation(fields: [userId], references: [id], onDelete: Cascade)
+  createdAt          DateTime  @default(now()) @map("created_at")
+  detrazioni         Json      // Array<Detrazione>
+  totaleRecuperabile Float     @map("totale_recuperabile")
+  pdfUrl             String?   @map("pdf_url") // URL Supabase Storage
+  paymentStatus      String    @default("pending") @map("payment_status") // pending, completed, failed
+  payment            Payment?
+
+  // Indexes for common queries
+  @@index([userId])
+  @@index([createdAt])
+  @@index([paymentStatus])
+  @@map("scans")
+}
+
+model Payment {
+  id              String    @id @default(cuid())
+  scanId          String    @unique @map("scan_id")
+  scan            Scan      @relation(fields: [scanId], references: [id], onDelete: Cascade)
+  stripeSessionId String    @unique @map("stripe_session_id")
+  amount          Float
+  status          String    @default("pending") // pending, completed, failed
+  createdAt       DateTime  @default(now()) @map("created_at")
+  completedAt     DateTime? @map("completed_at")
+
+  // Indexes for common queries
+  @@index([status])
+  @@index([createdAt])
+  @@map("payments")
+}

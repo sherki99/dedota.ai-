@@ -1,0 +1,1190 @@
+<html lang="it" class="scroll-smooth"><head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DEDOTTO.ai | Recupera le Tue Detrazioni Fiscali</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://code.iconify.design/iconify-icon/1.0.7/iconify-icon.min.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-green: #10B981;
+            --secondary-orange: #F97316;
+            --text-dark: #1F2937;
+            --bg-light: #F9FAFB;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            color: var(--text-dark);
+            overflow-x: hidden;
+        }
+
+        /* Spectacular Animations */
+
+        @keyframes gradientFlow {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        .text-animate-gradient {
+            background: linear-gradient(-45deg, #10B981, #F97316, #059669, #ea580c);
+            background-size: 300% 300%;
+            animation: gradientFlow 5s ease infinite;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        @keyframes waveLetter {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+        }
+
+        .letter-wave span {
+            display: inline-block;
+            animation: waveLetter 2s ease-in-out infinite;
+        }
+
+        /* Float Particles Background */
+        .bg-particles {
+            position: fixed;
+            top: 0; left: 0; width: 100%; height: 100%;
+            z-index: -1;
+            overflow: hidden;
+            pointer-events: none;
+        }
+
+        .particle {
+            position: absolute;
+            background: radial-gradient(circle, rgba(16, 185, 129, 0.1) 0%, rgba(249, 115, 22, 0.05) 100%);
+            border-radius: 50%;
+            animation: float 20s infinite linear;
+        }
+
+        @keyframes float {
+            0% { transform: translate(0, 0) rotate(0deg); opacity: 0; }
+            20% { opacity: 0.5; }
+            80% { opacity: 0.5; }
+            100% { transform: translate(100px, -1000px) rotate(360deg); opacity: 0; }
+        }
+
+        /* CTA Pulse */
+        @keyframes continuousGlow {
+            0%, 100% { box-shadow: 0 0 20px rgba(249, 115, 22, 0.4); }
+            50% { box-shadow: 0 0 40px rgba(249, 115, 22, 0.8), 0 0 0 10px rgba(249, 115, 22, 0.1); }
+        }
+        .cta-pulse {
+            animation: continuousGlow 3s infinite ease-in-out;
+        }
+
+        /* Flip Card 3D */
+        .perspective-1000 {
+            perspective: 1000px;
+        }
+        .card-flip-reveal {
+            opacity: 0;
+            transform: rotateY(-20deg) translateY(30px);
+            transition: all 0.8s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        }
+        .card-flip-reveal.visible {
+            opacity: 1;
+            transform: rotateY(0) translateY(0);
+        }
+
+        /* Connecting Line Animation */
+        .connection-line {
+            position: absolute;
+            top: 50%;
+            height: 2px;
+            background: linear-gradient(to right, #10B981, #F97316);
+            width: 0;
+            transition: width 1.5s ease-in-out;
+            z-index: -1;
+        }
+
+        /* Smooth Accordion */
+        .faq-item summary::-webkit-details-marker { display: none; }
+        .faq-item[open] summary iconify-icon { transform: rotate(180deg); }
+        
+        /* Icon Rotation */
+        .rotate-slow {
+            animation: rotateSlow 8s linear infinite;
+        }
+        @keyframes rotateSlow {
+            from { transform: rotate(0deg); }
+            to { transform: rotate(360deg); }
+        }
+
+        /* Ripple Effect */
+        .ripple-btn {
+            position: relative;
+            overflow: hidden;
+        }
+        .ripple-btn::after {
+            content: "";
+            position: absolute;
+            background: rgba(255, 255, 255, 0.3);
+            border-radius: 50%;
+            width: 100px;
+            height: 100px;
+            transform: scale(0);
+            opacity: 0;
+            pointer-events: none;
+            transition: transform 0.5s, opacity 1s;
+        }
+        .ripple-btn:active::after {
+            transform: scale(4);
+            opacity: 1;
+            transition: 0s;
+        }
+    </style>
+
+<meta name="preview-version" content="108bcb90-be8e-4a26-a077-4f196f766263">
+<meta name="preview-timestamp" content="2026-01-21T17:45:41.353Z">
+
+<style>
+          /* Hide scrollbar for Chrome, Safari and Opera */
+          html::-webkit-scrollbar,
+          body::-webkit-scrollbar,
+          *::-webkit-scrollbar {
+            display: none !important;
+            width: 0 !important;
+            height: 0 !important;
+          }
+          /* Hide scrollbar for IE, Edge and Firefox */
+          html, body, * {
+            -ms-overflow-style: none !important;
+            scrollbar-width: none !important;
+          }
+        </style>
+
+<script type="module">
+          // SuperDesign Preview Runtime
+          // NOTE: modern-screenshot is lazy-loaded only when screenshot is requested to improve performance
+          console.log('[SuperDesign] Preview loaded for version:', '108bcb90-be8e-4a26-a077-4f196f766263');
+
+          // Set up communication with parent frame if needed
+          window.__SUPERDESIGN_PREVIEW__ = {
+            versionId: '108bcb90-be8e-4a26-a077-4f196f766263',
+            timestamp: '2026-01-21T17:45:41.353Z',
+            _modernScreenshotModule: null, // Lazy-loaded module cache
+            // Add methods for communication
+            sendMessage: function(type, data) {
+              if (window.parent) {
+                window.parent.postMessage({
+                  source: 'superdesign-preview',
+                  type: type,
+                  data: data,
+                  versionId: this.versionId
+                }, '*');
+              }
+            },
+            // Report ready state
+            ready: function() {
+              this.sendMessage('ready', { timestamp: Date.now() });
+            },
+            // Internal screenshot capture logic - shared by both manual and auto capture
+            _captureScreenshotInternal: async function() {
+              // Lazy-load modern-screenshot only when needed (performance optimization)
+              if (!this._modernScreenshotModule) {
+                console.log('[SuperDesign] Loading modern-screenshot library...');
+                this._modernScreenshotModule = await import('https://esm.sh/modern-screenshot@4.6.6');
+              }
+              const modernScreenshot = this._modernScreenshotModule;
+
+              if (!modernScreenshot || !modernScreenshot.domToCanvas) {
+                throw new Error('modern-screenshot library not loaded');
+              }
+              console.log('[SuperDesign] modern-screenshot library loaded successfully');
+
+              // Get current viewport dimensions and scroll position
+              const scrollX = window.scrollX || window.pageXOffset;
+              const scrollY = window.scrollY || window.pageYOffset;
+              const viewportWidth = window.innerWidth;
+              const viewportHeight = window.innerHeight;
+
+              // Get full document dimensions to ensure we capture everything
+              const documentWidth = Math.max(
+                document.documentElement.scrollWidth,
+                document.documentElement.offsetWidth,
+                document.documentElement.clientWidth,
+                document.body.scrollWidth,
+                document.body.offsetWidth
+              );
+              const documentHeight = Math.max(
+                document.documentElement.scrollHeight,
+                document.documentElement.offsetHeight,
+                document.documentElement.clientHeight,
+                document.body.scrollHeight,
+                document.body.offsetHeight
+              );
+
+              // Use device pixel ratio for high-DPI screens (Retina, 4K, etc.)
+              // Cap at 1 on mobile to avoid iOS Safari canvas memory limits (~16MB)
+              const isMobile = /iPhone|iPad|iPod|Android/i.test(navigator.userAgent);
+              const pixelRatio = isMobile ? 1 : (window.devicePixelRatio || 1);
+
+              console.log('[SuperDesign] Viewport info:', {
+                scrollX,
+                scrollY,
+                viewportWidth,
+                viewportHeight,
+                pixelRatio
+              });
+
+              // Calculate estimated memory usage for canvas (width * height * 4 bytes per pixel)
+              const estimatedFullCanvasMemoryMB = (documentWidth * pixelRatio * documentHeight * pixelRatio * 4) / (1024 * 1024);
+              console.log('[SuperDesign] Document info:', {
+                documentWidth,
+                documentHeight,
+                estimatedFullCanvasMemoryMB: estimatedFullCanvasMemoryMB.toFixed(2) + 'MB',
+                isMobile
+              });
+
+              let dataUrl;
+
+              if (isMobile) {
+                // Mobile path: Capture viewport directly to avoid memory issues
+                // iOS Safari has ~16MB canvas memory limit, so we skip full document capture
+                console.log('[SuperDesign] Mobile device: using direct viewport capture to avoid memory limits');
+
+                // Create a wrapper div positioned to show only the current viewport
+                const wrapper = document.createElement('div');
+                wrapper.style.cssText = 'position:fixed;top:0;left:0;width:' + viewportWidth + 'px;height:' + viewportHeight + 'px;overflow:hidden;z-index:999999;pointer-events:none;';
+
+                // Clone the body and position it at negative scroll offset
+                const clone = document.body.cloneNode(true);
+                clone.style.cssText = 'position:absolute;top:' + (-scrollY) + 'px;left:' + (-scrollX) + 'px;margin:0;width:' + documentWidth + 'px;';
+
+                wrapper.appendChild(clone);
+                document.body.appendChild(wrapper);
+
+                try {
+                  // Capture only the viewport-sized wrapper
+                  const viewportCanvas = await modernScreenshot.domToCanvas(wrapper, {
+                    scale: 1,
+                    backgroundColor: '#ffffff',
+                    width: viewportWidth,
+                    height: viewportHeight,
+                  });
+
+                  console.log('[SuperDesign] Mobile viewport captured, canvas size:', {
+                    canvasWidth: viewportCanvas.width,
+                    canvasHeight: viewportCanvas.height,
+                    estimatedMemoryMB: ((viewportCanvas.width * viewportCanvas.height * 4) / (1024 * 1024)).toFixed(2) + 'MB'
+                  });
+
+                  dataUrl = viewportCanvas.toDataURL('image/png', 0.5);
+                } finally {
+                  // Always clean up the wrapper
+                  document.body.removeChild(wrapper);
+                }
+              } else {
+                // Desktop path: Capture full document then crop (higher quality, more memory available)
+                const fullCanvas = await modernScreenshot.domToCanvas(document.documentElement, {
+                  scale: pixelRatio,
+                  backgroundColor: '#ffffff',
+                  width: documentWidth,
+                  height: documentHeight,
+                });
+
+                console.log('[SuperDesign] Full page captured, canvas size:', {
+                  canvasWidth: fullCanvas.width,
+                  canvasHeight: fullCanvas.height
+                });
+                console.log('[SuperDesign] Now cropping to viewport...');
+
+                // Create a new canvas for the viewport only (scaled by pixelRatio)
+                const viewportCanvas = document.createElement('canvas');
+                viewportCanvas.width = viewportWidth * pixelRatio;
+                viewportCanvas.height = viewportHeight * pixelRatio;
+                const ctx = viewportCanvas.getContext('2d');
+
+                if (!ctx) {
+                  throw new Error('Failed to get canvas context');
+                }
+
+                // Draw only the viewport area from the full canvas
+                ctx.drawImage(
+                  fullCanvas,
+                  scrollX * pixelRatio, scrollY * pixelRatio, viewportWidth * pixelRatio, viewportHeight * pixelRatio,
+                  0, 0, viewportWidth * pixelRatio, viewportHeight * pixelRatio
+                );
+
+                console.log('[SuperDesign] Converting to dataURL, viewport canvas size:', {
+                  width: viewportCanvas.width,
+                  height: viewportCanvas.height,
+                  estimatedMemoryMB: ((viewportCanvas.width * viewportCanvas.height * 4) / (1024 * 1024)).toFixed(2) + 'MB'
+                });
+
+                dataUrl = viewportCanvas.toDataURL('image/png', 1.0);
+              }
+
+              console.log('[SuperDesign] toDataURL result:', {
+                length: dataUrl?.length || 0,
+                first50Chars: dataUrl?.substring(0, 50) || 'null/undefined',
+                isValidPrefix: dataUrl?.startsWith('data:image/png;base64,') || false
+              });
+
+              // Validate the dataUrl is a proper base64 image (iOS Safari can return garbage under memory pressure)
+              if (!dataUrl || !dataUrl.startsWith('data:image/png;base64,') || dataUrl.length < 100) {
+                throw new Error('Invalid screenshot data: toDataURL returned invalid result (length: ' + (dataUrl?.length || 0) + ', first50: ' + (dataUrl?.substring(0, 50) || 'null') + ')');
+              }
+
+              return {
+                dataUrl: dataUrl,
+                viewportWidth: viewportWidth,
+                viewportHeight: viewportHeight,
+                pixelRatio: pixelRatio
+              };
+            },
+            // Auto-capture screenshot (triggered automatically after page load in iframe)
+            autoCapture: async function() {
+              // Only run in iframe context
+              if (window === window.parent) {
+                console.log('[SuperDesign] Not in iframe, skipping auto-screenshot');
+                return;
+              }
+
+              try {
+                console.log('[SuperDesign] Auto-capture: starting...');
+                const result = await this._captureScreenshotInternal();
+
+                // Send auto-screenshot message (different type from manual capture)
+                this.sendMessage('auto-screenshot', {
+                  dataUrl: result.dataUrl,
+                  timestamp: Date.now(),
+                  viewportWidth: result.viewportWidth,
+                  viewportHeight: result.viewportHeight,
+                  pixelRatio: result.pixelRatio,
+                });
+
+                console.log('[SuperDesign] Auto-capture: sent to parent');
+              } catch (error) {
+                console.error('[SuperDesign] Auto-capture failed:', error);
+                // Silent failure - don't send error message for auto-capture
+              }
+            },
+            // Screenshot capture function (for manual requests from parent)
+            captureScreenshot: async function(requestId, autoCaptureId) {
+              try {
+                console.log('[SuperDesign] Capturing screenshot of current viewport...', { requestId, autoCaptureId });
+
+                // Store requestId and autoCaptureId for use in sendMessage
+                this._currentRequestId = requestId;
+                this._currentAutoCaptureId = autoCaptureId;
+
+                const result = await this._captureScreenshotInternal();
+
+                console.log('[SuperDesign] Screenshot captured successfully');
+
+                // Send screenshot data to parent with viewport dimensions for proper display
+                this.sendMessage('screenshot-captured', {
+                  dataUrl: result.dataUrl,
+                  timestamp: Date.now(),
+                  viewportWidth: result.viewportWidth,
+                  viewportHeight: result.viewportHeight,
+                  pixelRatio: result.pixelRatio,
+                  // Echo back requestId and autoCaptureId to identify this response
+                  requestId: this._currentRequestId,
+                  autoCaptureId: this._currentAutoCaptureId
+                });
+
+                return result.dataUrl;
+              } catch (error) {
+                console.error('[SuperDesign] Screenshot capture failed:', error);
+                this.sendMessage('screenshot-error', {
+                  error: error.message || String(error),
+                  timestamp: Date.now(),
+                  // Echo back requestId and autoCaptureId to identify this response
+                  requestId: this._currentRequestId,
+                  autoCaptureId: this._currentAutoCaptureId
+                });
+                throw error;
+              }
+            }
+          };
+          
+          // Font loading helper - dynamically load Google Fonts
+          window.__SUPERDESIGN_PREVIEW__.loadedFonts = new Set();
+          window.__SUPERDESIGN_PREVIEW__.loadGoogleFont = function(fontFamily) {
+            // Skip if already loaded or is a system/custom font
+            if (!fontFamily || this.loadedFonts.has(fontFamily)) return;
+            if (fontFamily.startsWith('Custom-')) return;
+
+            const systemFonts = ['system-ui', '-apple-system', 'BlinkMacSystemFont', 'Segoe UI',
+              'Roboto', 'Helvetica', 'Arial', 'sans-serif', 'Georgia', 'Times New Roman',
+              'Times', 'serif', 'Menlo', 'Monaco', 'Consolas', 'Courier New', 'monospace'];
+            if (systemFonts.some(sf => fontFamily.toLowerCase().includes(sf.toLowerCase()))) return;
+
+            // Add preconnect if not present
+            if (!document.querySelector('link[href*="fonts.googleapis.com"]')) {
+              const preconnect1 = document.createElement('link');
+              preconnect1.rel = 'preconnect';
+              preconnect1.href = 'https://fonts.googleapis.com';
+              document.head.appendChild(preconnect1);
+
+              const preconnect2 = document.createElement('link');
+              preconnect2.rel = 'preconnect';
+              preconnect2.href = 'https://fonts.gstatic.com';
+              preconnect2.crossOrigin = 'anonymous';
+              document.head.appendChild(preconnect2);
+            }
+
+            // Load the font
+            const linkId = 'google-font-' + fontFamily.replace(/\s+/g, '-').toLowerCase();
+            if (!document.getElementById(linkId)) {
+              const link = document.createElement('link');
+              link.id = linkId;
+              link.rel = 'stylesheet';
+              link.href = 'https://fonts.googleapis.com/css2?family=' + encodeURIComponent(fontFamily) + ':wght@400;500;600;700&display=swap';
+              link.onerror = function() {
+                console.error('[SuperDesign] Failed to load Google Font:', fontFamily);
+              };
+              document.head.appendChild(link);
+            }
+
+            this.loadedFonts.add(fontFamily);
+          };
+
+          // Custom font loading helper - dynamically inject @font-face
+          window.__SUPERDESIGN_PREVIEW__.loadedCustomFonts = new Set();
+          window.__SUPERDESIGN_PREVIEW__.loadCustomFont = function(fontInfo) {
+            // fontInfo: { family: string, url: string, format: string }
+            if (!fontInfo || !fontInfo.family || !fontInfo.url) return;
+            if (this.loadedCustomFonts.has(fontInfo.family)) return;
+
+            const styleId = 'custom-font-' + fontInfo.family.replace(/[^a-zA-Z0-9]/g, '-');
+            if (document.getElementById(styleId)) return;
+
+            const style = document.createElement('style');
+            style.id = styleId;
+            style.textContent = '@font-face { ' +
+              'font-family: "' + fontInfo.family + '"; ' +
+              'src: url("' + fontInfo.url + '") format("' + (fontInfo.format || 'woff2') + '"); ' +
+              'font-weight: 100 900; ' +
+              'font-style: normal; ' +
+              'font-display: swap; ' +
+            '}';
+            document.head.appendChild(style);
+
+            this.loadedCustomFonts.add(fontInfo.family);
+          };
+
+          // Theme sync functionality - Apply CSS variables from parent
+          window.__SUPERDESIGN_PREVIEW__.applyTheme = function(payload, isDark) {
+            const root = document.documentElement;
+
+            // Apply color variables based on mode
+            const colorVars = isDark ? payload.dark : payload.light;
+            for (const [name, value] of Object.entries(colorVars)) {
+              root.style.setProperty(name, value);
+            }
+
+            // Load custom fonts first (if any)
+            if (payload.customFonts && Array.isArray(payload.customFonts)) {
+              payload.customFonts.forEach(fontInfo => {
+                this.loadCustomFont(fontInfo);
+              });
+            }
+
+            // Apply typography variables and load fonts
+            if (payload.typography) {
+              // Load Google Fonts dynamically (skip custom fonts)
+              if (payload.typography.fontSans && !payload.typography.fontSans.startsWith('Custom-')) {
+                this.loadGoogleFont(payload.typography.fontSans);
+              }
+              if (payload.typography.fontSerif && !payload.typography.fontSerif.startsWith('Custom-')) {
+                this.loadGoogleFont(payload.typography.fontSerif);
+              }
+              if (payload.typography.fontMono && !payload.typography.fontMono.startsWith('Custom-')) {
+                this.loadGoogleFont(payload.typography.fontMono);
+              }
+
+              // Set CSS variables with proper quoting for font families
+              // Extract the primary font name and format it correctly for CSS
+              // - Font names with spaces MUST be quoted: "Source Sans 3"
+              // - Simple font names can be unquoted but we quote for safety: "Inter"
+              const formatFontValue = (fontFamily) => {
+                if (!fontFamily) return fontFamily;
+                // Split by comma and take the first part (ignore fallbacks)
+                const firstFont = fontFamily.split(',')[0].trim();
+                // Remove any surrounding quotes
+                const cleanFont = firstFont.replace(/^["']|["']$/g, '');
+                // Don't quote CSS var() references
+                if (cleanFont.startsWith('var(')) {
+                  return cleanFont;
+                }
+                // Quote regular font names
+                return '"' + cleanFont + '"';
+              };
+              const fontSansValue = formatFontValue(payload.typography.fontSans);
+              const fontSerifValue = formatFontValue(payload.typography.fontSerif);
+              const fontMonoValue = formatFontValue(payload.typography.fontMono);
+
+              root.style.setProperty('--font-sans', fontSansValue);
+              root.style.setProperty('--font-serif', fontSerifValue);
+              root.style.setProperty('--font-mono', fontMonoValue);
+              root.style.setProperty('--font-size', payload.typography.fontSize);
+              root.style.setProperty('--line-height', payload.typography.lineHeight);
+              root.style.setProperty('--letter-spacing-body', payload.typography.letterSpacing);
+              root.style.setProperty('--letter-spacing-heading', payload.typography.headingLetterSpacing);
+              root.style.setProperty('--font-weight-regular', payload.typography.fontWeightRegular);
+              root.style.setProperty('--font-weight-bold', payload.typography.fontWeightBold);
+            }
+
+            // Apply effects variables
+            if (payload.effects) {
+              root.style.setProperty('--radius', payload.effects.radius);
+              root.style.setProperty('--shadow', payload.effects.shadow);
+            }
+
+            // Toggle dark class on html element
+            if (isDark) {
+              root.classList.add('dark');
+            } else {
+              root.classList.remove('dark');
+            }
+          };
+
+          // Listen for messages from parent (screenshot and theme)
+          window.addEventListener('message', function(event) {
+            // Security: You might want to check event.origin in production
+            if (event.data && event.data.type === 'request-screenshot') {
+              console.log('[SuperDesign] Received screenshot request from parent', {
+                requestId: event.data.requestId,
+                autoCaptureId: event.data.autoCaptureId
+              });
+              if (window.__SUPERDESIGN_PREVIEW__) {
+                // Pass requestId and autoCaptureId to captureScreenshot so they can be echoed back
+                window.__SUPERDESIGN_PREVIEW__.captureScreenshot(event.data.requestId, event.data.autoCaptureId);
+              }
+            }
+
+            // Handle theme update messages
+            if (event.data && event.data.type === 'superdesign-theme-update') {
+              if (window.__SUPERDESIGN_PREVIEW__ && event.data.payload) {
+                const isDark = event.data.isDark || false;
+                window.__SUPERDESIGN_PREVIEW__.applyTheme(event.data.payload, isDark);
+                // Acknowledge theme applied
+                window.__SUPERDESIGN_PREVIEW__.sendMessage('theme-applied', {
+                  timestamp: Date.now(),
+                  isDark: isDark
+                });
+              }
+            }
+
+            // Handle route navigation messages (hash-based routing for performance)
+            if (event.data && event.data.type === 'navigate-to-route') {
+              const route = event.data.route;
+              if (route) {
+                console.log('[SuperDesign] Navigating to route:', route);
+                // Update hash without triggering full page reload
+                if (route === '/') {
+                  // Remove hash for root route
+                  if (window.location.hash) {
+                    history.pushState(null, '', window.location.pathname + window.location.search);
+                    window.dispatchEvent(new HashChangeEvent('hashchange'));
+                  }
+                } else {
+                  // Set hash for non-root routes
+                  const newHash = '#' + route;
+                  if (window.location.hash !== newHash) {
+                    window.location.hash = route;
+                  }
+                }
+              }
+            }
+          });
+          
+          // Notify parent when page is ready (DOMContentLoaded)
+          if (document.readyState === 'loading') {
+            document.addEventListener('DOMContentLoaded', function() {
+              window.__SUPERDESIGN_PREVIEW__.ready();
+            });
+          } else {
+            window.__SUPERDESIGN_PREVIEW__.ready();
+          }
+
+          // Notify parent when page is fully loaded AND rendered
+          // We wait for: load event -> requestAnimationFrame (paint) -> delay for React rendering
+          function onPageFullyLoaded() {
+            // Wait for next animation frame (ensures browser has painted)
+            requestAnimationFrame(function() {
+              // Wait one more frame to be safe
+              requestAnimationFrame(function() {
+                // 1.5s delay: Send loaded message for React rendering
+                setTimeout(function() {
+                  window.__SUPERDESIGN_PREVIEW__.sendMessage('loaded', { timestamp: Date.now() });
+                }, 1500);
+
+                // 3s delay: Auto-capture screenshot (only in iframe context)
+                // Used for Component version thumbnails - saves screenshot to backend
+                // Disabled for Draft previews to reduce memory usage (no thumbnails needed)
+                // Auto-capture disabled for this preview type
+              });
+            });
+          }
+
+          if (document.readyState === 'complete') {
+            onPageFullyLoaded();
+          } else {
+            window.addEventListener('load', onPageFullyLoaded);
+          }
+        </script>
+<style>*, ::before, ::after{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/* ! tailwindcss v3.4.17 | MIT License | https://tailwindcss.com */*,::after,::before{box-sizing:border-box;border-width:0;border-style:solid;border-color:#e5e7eb}::after,::before{--tw-content:''}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;tab-size:4;font-family:ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0;padding:0}legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.visible{visibility:visible}.absolute{position:absolute}.relative{position:relative}.sticky{position:sticky}.-inset-4{inset:-1rem}.inset-0{inset:0px}.top-0{top:0px}.right-0{right:0px}.-bottom-8{bottom:-2rem}.-left-8{left:-2rem}.left-1\/2{left:50%}.top-6{top:1.5rem}.-bottom-24{bottom:-6rem}.-left-24{left:-6rem}.-right-24{right:-6rem}.-top-24{top:-6rem}.z-50{z-index:50}.-z-10{z-index:-10}.z-10{z-index:10}.col-span-1{grid-column:span 1 / span 1}.mx-auto{margin-left:auto;margin-right:auto}.mt-2{margin-top:0.5rem}.mb-24{margin-bottom:6rem}.mb-6{margin-bottom:1.5rem}.mb-8{margin-bottom:2rem}.mb-4{margin-bottom:1rem}.mb-20{margin-bottom:5rem}.mb-2{margin-bottom:0.5rem}.mt-6{margin-top:1.5rem}.mb-32{margin-bottom:8rem}.mt-20{margin-top:5rem}.inline-block{display:inline-block}.flex{display:flex}.inline-flex{display:inline-flex}.grid{display:grid}.hidden{display:none}.aspect-\[4\/3\]{aspect-ratio:4/3}.h-10{height:2.5rem}.h-3{height:0.75rem}.h-full{height:100%}.h-14{height:3.5rem}.h-auto{height:auto}.h-24{height:6rem}.h-16{height:4rem}.h-1{height:0.25rem}.h-64{height:16rem}.min-h-screen{min-height:100vh}.w-10{width:2.5rem}.w-full{width:100%}.w-3{width:0.75rem}.w-14{width:3.5rem}.w-24{width:6rem}.w-16{width:4rem}.w-0{width:0px}.w-64{width:16rem}.max-w-7xl{max-width:80rem}.max-w-xl{max-width:36rem}.max-w-2xl{max-width:42rem}.max-w-4xl{max-width:56rem}.max-w-6xl{max-width:72rem}.max-w-md{max-width:28rem}.flex-1{flex:1 1 0%}.-translate-x-1\/2{--tw-translate-x:-50%;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.transform{transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}@keyframes bounce{0%, 100%{transform:translateY(-25%);animation-timing-function:cubic-bezier(0.8,0,1,1)}50%{transform:none;animation-timing-function:cubic-bezier(0,0,0.2,1)}}.animate-bounce{animation:bounce 1s infinite}@keyframes ping{75%, 100%{transform:scale(2);opacity:0}}.animate-ping{animation:ping 1s cubic-bezier(0, 0, 0.2, 1) infinite}@keyframes pulse{50%{opacity:.5}}.animate-pulse{animation:pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite}.cursor-pointer{cursor:pointer}.select-none{-webkit-user-select:none;user-select:none}.list-none{list-style-type:none}.grid-cols-1{grid-template-columns:repeat(1, minmax(0, 1fr))}.grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.flex-col{flex-direction:column}.items-end{align-items:flex-end}.items-center{align-items:center}.justify-center{justify-content:center}.justify-between{justify-content:space-between}.gap-2{gap:0.5rem}.gap-8{gap:2rem}.gap-16{gap:4rem}.gap-3{gap:0.75rem}.gap-6{gap:1.5rem}.gap-4{gap:1rem}.gap-10{gap:2.5rem}.gap-20{gap:5rem}.space-y-10 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(2.5rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(2.5rem * var(--tw-space-y-reverse))}.space-y-6 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1.5rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1.5rem * var(--tw-space-y-reverse))}.space-y-4 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1rem * var(--tw-space-y-reverse))}.space-y-8 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(2rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(2rem * var(--tw-space-y-reverse))}.overflow-hidden{overflow:hidden}.scroll-smooth{scroll-behavior:smooth}.rounded-xl{border-radius:0.75rem}.rounded-full{border-radius:9999px}.rounded-\[2rem\]{border-radius:2rem}.rounded-\[3\.5rem\]{border-radius:3.5rem}.rounded-\[3rem\]{border-radius:3rem}.rounded-2xl{border-radius:1rem}.rounded-3xl{border-radius:1.5rem}.rounded-\[2\.5rem\]{border-radius:2.5rem}.rounded-\[4rem\]{border-radius:4rem}.border-2{border-width:2px}.border{border-width:1px}.border-b{border-bottom-width:1px}.border-t{border-top-width:1px}.border-gray-100{--tw-border-opacity:1;border-color:rgb(243 244 246 / var(--tw-border-opacity, 1))}.border-\[\#10B981\]{--tw-border-opacity:1;border-color:rgb(16 185 129 / var(--tw-border-opacity, 1))}.border-\[\#10B981\]\/20{border-color:rgb(16 185 129 / 0.2)}.border-gray-50{--tw-border-opacity:1;border-color:rgb(249 250 251 / var(--tw-border-opacity, 1))}.border-transparent{border-color:transparent}.bg-\[\#10B981\]{--tw-bg-opacity:1;background-color:rgb(16 185 129 / var(--tw-bg-opacity, 1))}.bg-\[\#F9FAFB\]\/80{background-color:rgb(249 250 251 / 0.8)}.bg-\[\#10B981\]\/10{background-color:rgb(16 185 129 / 0.1)}.bg-\[\#F97316\]{--tw-bg-opacity:1;background-color:rgb(249 115 22 / var(--tw-bg-opacity, 1))}.bg-white{--tw-bg-opacity:1;background-color:rgb(255 255 255 / var(--tw-bg-opacity, 1))}.bg-green-100{--tw-bg-opacity:1;background-color:rgb(220 252 231 / var(--tw-bg-opacity, 1))}.bg-gray-50{--tw-bg-opacity:1;background-color:rgb(249 250 251 / var(--tw-bg-opacity, 1))}.bg-\[\#F9FAFB\]{--tw-bg-opacity:1;background-color:rgb(249 250 251 / var(--tw-bg-opacity, 1))}.bg-red-50{--tw-bg-opacity:1;background-color:rgb(254 242 242 / var(--tw-bg-opacity, 1))}.bg-blue-50{--tw-bg-opacity:1;background-color:rgb(239 246 255 / var(--tw-bg-opacity, 1))}.bg-red-500{--tw-bg-opacity:1;background-color:rgb(239 68 68 / var(--tw-bg-opacity, 1))}.bg-blue-500{--tw-bg-opacity:1;background-color:rgb(59 130 246 / var(--tw-bg-opacity, 1))}.bg-orange-50{--tw-bg-opacity:1;background-color:rgb(255 247 237 / var(--tw-bg-opacity, 1))}.bg-green-50{--tw-bg-opacity:1;background-color:rgb(240 253 244 / var(--tw-bg-opacity, 1))}.bg-orange-500{--tw-bg-opacity:1;background-color:rgb(249 115 22 / var(--tw-bg-opacity, 1))}.bg-green-500{--tw-bg-opacity:1;background-color:rgb(34 197 94 / var(--tw-bg-opacity, 1))}.bg-purple-50{--tw-bg-opacity:1;background-color:rgb(250 245 255 / var(--tw-bg-opacity, 1))}.bg-purple-500{--tw-bg-opacity:1;background-color:rgb(168 85 247 / var(--tw-bg-opacity, 1))}.bg-teal-50{--tw-bg-opacity:1;background-color:rgb(240 253 250 / var(--tw-bg-opacity, 1))}.bg-teal-500{--tw-bg-opacity:1;background-color:rgb(20 184 166 / var(--tw-bg-opacity, 1))}.bg-\[\#1F2937\]{--tw-bg-opacity:1;background-color:rgb(31 41 55 / var(--tw-bg-opacity, 1))}.bg-gradient-to-r{background-image:linear-gradient(to right, var(--tw-gradient-stops))}.bg-\[radial-gradient\(circle_at_center\2c _var\(--tw-gradient-stops\)\)\]{background-image:radial-gradient(circle at center, var(--tw-gradient-stops))}.from-\[\#10B981\]\/20{--tw-gradient-from:rgb(16 185 129 / 0.2) var(--tw-gradient-from-position);--tw-gradient-to:rgb(16 185 129 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.from-white{--tw-gradient-from:#fff var(--tw-gradient-from-position);--tw-gradient-to:rgb(255 255 255 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.via-transparent{--tw-gradient-to:rgb(0 0 0 / 0)  var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), transparent var(--tw-gradient-via-position), var(--tw-gradient-to)}.to-\[\#F97316\]\/20{--tw-gradient-to:rgb(249 115 22 / 0.2) var(--tw-gradient-to-position)}.to-transparent{--tw-gradient-to:transparent var(--tw-gradient-to-position)}.object-cover{object-fit:cover}.p-6{padding:1.5rem}.p-8{padding:2rem}.p-10{padding:2.5rem}.p-12{padding:3rem}.px-6{padding-left:1.5rem;padding-right:1.5rem}.py-4{padding-top:1rem;padding-bottom:1rem}.py-2\.5{padding-top:0.625rem;padding-bottom:0.625rem}.px-4{padding-left:1rem;padding-right:1rem}.py-1\.5{padding-top:0.375rem;padding-bottom:0.375rem}.px-10{padding-left:2.5rem;padding-right:2.5rem}.py-5{padding-top:1.25rem;padding-bottom:1.25rem}.py-32{padding-top:8rem;padding-bottom:8rem}.px-16{padding-left:4rem;padding-right:4rem}.py-6{padding-top:1.5rem;padding-bottom:1.5rem}.py-20{padding-top:5rem;padding-bottom:5rem}.pb-32{padding-bottom:8rem}.pt-16{padding-top:4rem}.pt-10{padding-top:2.5rem}.text-center{text-align:center}.text-2xl{font-size:1.5rem;line-height:2rem}.text-5xl{font-size:3rem;line-height:1}.text-6xl{font-size:3.75rem;line-height:1}.text-sm{font-size:0.875rem;line-height:1.25rem}.text-xl{font-size:1.25rem;line-height:1.75rem}.text-3xl{font-size:1.875rem;line-height:2.25rem}.text-4xl{font-size:2.25rem;line-height:2.5rem}.text-8xl{font-size:6rem;line-height:1}.text-7xl{font-size:4.5rem;line-height:1}.text-lg{font-size:1.125rem;line-height:1.75rem}.font-bold{font-weight:700}.font-extrabold{font-weight:800}.font-semibold{font-weight:600}.font-black{font-weight:900}.font-medium{font-weight:500}.uppercase{text-transform:uppercase}.leading-\[1\.05\]{line-height:1.05}.leading-relaxed{line-height:1.625}.leading-tight{line-height:1.25}.tracking-tight{letter-spacing:-0.025em}.tracking-normal{letter-spacing:0em}.tracking-tighter{letter-spacing:-0.05em}.tracking-wider{letter-spacing:0.05em}.tracking-widest{letter-spacing:0.1em}.text-white{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.text-\[\#10B981\]{--tw-text-opacity:1;color:rgb(16 185 129 / var(--tw-text-opacity, 1))}.text-\[\#1F2937\]{--tw-text-opacity:1;color:rgb(31 41 55 / var(--tw-text-opacity, 1))}.text-\[\#059669\]{--tw-text-opacity:1;color:rgb(5 150 105 / var(--tw-text-opacity, 1))}.text-\[\#F97316\]{--tw-text-opacity:1;color:rgb(249 115 22 / var(--tw-text-opacity, 1))}.text-gray-400{--tw-text-opacity:1;color:rgb(156 163 175 / var(--tw-text-opacity, 1))}.text-\[\#6B7280\]{--tw-text-opacity:1;color:rgb(107 114 128 / var(--tw-text-opacity, 1))}.text-gray-800{--tw-text-opacity:1;color:rgb(31 41 55 / var(--tw-text-opacity, 1))}.text-gray-500{--tw-text-opacity:1;color:rgb(107 114 128 / var(--tw-text-opacity, 1))}.text-gray-100{--tw-text-opacity:1;color:rgb(243 244 246 / var(--tw-text-opacity, 1))}.text-green-100{--tw-text-opacity:1;color:rgb(220 252 231 / var(--tw-text-opacity, 1))}.text-red-500{--tw-text-opacity:1;color:rgb(239 68 68 / var(--tw-text-opacity, 1))}.text-blue-500{--tw-text-opacity:1;color:rgb(59 130 246 / var(--tw-text-opacity, 1))}.text-orange-500{--tw-text-opacity:1;color:rgb(249 115 22 / var(--tw-text-opacity, 1))}.text-green-500{--tw-text-opacity:1;color:rgb(34 197 94 / var(--tw-text-opacity, 1))}.text-purple-500{--tw-text-opacity:1;color:rgb(168 85 247 / var(--tw-text-opacity, 1))}.text-teal-500{--tw-text-opacity:1;color:rgb(20 184 166 / var(--tw-text-opacity, 1))}.text-gray-600{--tw-text-opacity:1;color:rgb(75 85 99 / var(--tw-text-opacity, 1))}.opacity-75{opacity:0.75}.opacity-10{opacity:0.1}.opacity-20{opacity:0.2}.opacity-50{opacity:0.5}.shadow-2xl{--tw-shadow:0 25px 50px -12px rgb(0 0 0 / 0.25);--tw-shadow-colored:0 25px 50px -12px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-\[0_40px_100px_-20px_rgba\(0\2c 0\2c 0\2c 0\.15\)\]{--tw-shadow:0 40px 100px -20px rgba(0,0,0,0.15);--tw-shadow-colored:0 40px 100px -20px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-xl{--tw-shadow:0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 20px 25px -5px var(--tw-shadow-color), 0 8px 10px -6px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-orange-300{--tw-shadow-color:#fdba74;--tw-shadow:var(--tw-shadow-colored)}.shadow-orange-500\/50{--tw-shadow-color:rgb(249 115 22 / 0.5);--tw-shadow:var(--tw-shadow-colored)}.blur-3xl{--tw-blur:blur(64px);filter:var(--tw-blur) var(--tw-brightness) var(--tw-contrast) var(--tw-grayscale) var(--tw-hue-rotate) var(--tw-invert) var(--tw-saturate) var(--tw-sepia) var(--tw-drop-shadow)}.blur-\[100px\]{--tw-blur:blur(100px);filter:var(--tw-blur) var(--tw-brightness) var(--tw-contrast) var(--tw-grayscale) var(--tw-hue-rotate) var(--tw-invert) var(--tw-saturate) var(--tw-sepia) var(--tw-drop-shadow)}.backdrop-blur-md{--tw-backdrop-blur:blur(12px);-webkit-backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia)}.transition-transform{transition-property:transform;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.transition-all{transition-property:all;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.transition-colors{transition-property:color, background-color, border-color, fill, stroke, -webkit-text-decoration-color;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, -webkit-text-decoration-color;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.duration-700{transition-duration:700ms}.duration-1000{transition-duration:1000ms}.duration-500{transition-duration:500ms}.after\:absolute::after{content:var(--tw-content);position:absolute}.after\:-bottom-1::after{content:var(--tw-content);bottom:-0.25rem}.after\:left-0::after{content:var(--tw-content);left:0px}.after\:h-0\.5::after{content:var(--tw-content);height:0.125rem}.after\:w-0::after{content:var(--tw-content);width:0px}.after\:bg-\[\#10B981\]::after{content:var(--tw-content);--tw-bg-opacity:1;background-color:rgb(16 185 129 / var(--tw-bg-opacity, 1))}.after\:transition-all::after{content:var(--tw-content);transition-property:all;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.after\:content-\[\'\'\]::after{--tw-content:'';content:var(--tw-content)}.hover\:-translate-y-1:hover{--tw-translate-y:-0.25rem;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.hover\:translate-y-\[-10px\]:hover{--tw-translate-y:-10px;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.hover\:-translate-y-3:hover{--tw-translate-y:-0.75rem;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.hover\:rotate-2:hover{--tw-rotate:2deg;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.hover\:scale-105:hover{--tw-scale-x:1.05;--tw-scale-y:1.05;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.hover\:scale-110:hover{--tw-scale-x:1.1;--tw-scale-y:1.1;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.hover\:gap-5:hover{gap:1.25rem}.hover\:border-\[\#10B981\]\/30:hover{border-color:rgb(16 185 129 / 0.3)}.hover\:border-\[\#F97316\]\/30:hover{border-color:rgb(249 115 22 / 0.3)}.hover\:border-gray-100:hover{--tw-border-opacity:1;border-color:rgb(243 244 246 / var(--tw-border-opacity, 1))}.hover\:bg-\[\#10B981\]:hover{--tw-bg-opacity:1;background-color:rgb(16 185 129 / var(--tw-bg-opacity, 1))}.hover\:bg-gray-50:hover{--tw-bg-opacity:1;background-color:rgb(249 250 251 / var(--tw-bg-opacity, 1))}.hover\:bg-white:hover{--tw-bg-opacity:1;background-color:rgb(255 255 255 / var(--tw-bg-opacity, 1))}.hover\:text-\[\#10B981\]:hover{--tw-text-opacity:1;color:rgb(16 185 129 / var(--tw-text-opacity, 1))}.hover\:text-white:hover{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.hover\:shadow-2xl:hover{--tw-shadow:0 25px 50px -12px rgb(0 0 0 / 0.25);--tw-shadow-colored:0 25px 50px -12px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.hover\:shadow-\[0_20px_60px_-15px_rgba\(239\2c 68\2c 68\2c 0\.2\)\]:hover{--tw-shadow:0 20px 60px -15px rgba(239,68,68,0.2);--tw-shadow-colored:0 20px 60px -15px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.hover\:shadow-\[0_20px_60px_-15px_rgba\(59\2c 130\2c 246\2c 0\.2\)\]:hover{--tw-shadow:0 20px 60px -15px rgba(59,130,246,0.2);--tw-shadow-colored:0 20px 60px -15px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.hover\:shadow-\[0_20px_60px_-15px_rgba\(249\2c 115\2c 22\2c 0\.2\)\]:hover{--tw-shadow:0 20px 60px -15px rgba(249,115,22,0.2);--tw-shadow-colored:0 20px 60px -15px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.hover\:shadow-\[0_20px_60px_-15px_rgba\(16\2c 185\2c 129\2c 0\.2\)\]:hover{--tw-shadow:0 20px 60px -15px rgba(16,185,129,0.2);--tw-shadow-colored:0 20px 60px -15px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.hover\:shadow-\[0_20px_60px_-15px_rgba\(168\2c 85\2c 247\2c 0\.2\)\]:hover{--tw-shadow:0 20px 60px -15px rgba(168,85,247,0.2);--tw-shadow-colored:0 20px 60px -15px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.hover\:shadow-\[0_20px_60px_-15px_rgba\(20\2c 184\2c 166\2c 0\.2\)\]:hover{--tw-shadow:0 20px 60px -15px rgba(20,184,166,0.2);--tw-shadow-colored:0 20px 60px -15px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.hover\:shadow-xl:hover{--tw-shadow:0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 20px 25px -5px var(--tw-shadow-color), 0 8px 10px -6px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.hover\:after\:w-full:hover::after{content:var(--tw-content);width:100%}.active\:scale-95:active{--tw-scale-x:.95;--tw-scale-y:.95;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.group:hover .group-hover\:w-full{width:100%}.group:hover .group-hover\:translate-x-1{--tw-translate-x:0.25rem;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.group:hover .group-hover\:rotate-12{--tw-rotate:12deg;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.group:hover .group-hover\:rotate-\[360deg\]{--tw-rotate:360deg;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.group:hover .group-hover\:rotate-\[-12deg\]{--tw-rotate:-12deg;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.group:hover .group-hover\:scale-110{--tw-scale-x:1.1;--tw-scale-y:1.1;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}@media (min-width: 640px){.sm\:flex-row{flex-direction:row}}@media (min-width: 768px){.md\:col-span-2{grid-column:span 2 / span 2}.md\:block{display:block}.md\:flex{display:flex}.md\:hidden{display:none}.md\:grid-cols-3{grid-template-columns:repeat(3, minmax(0, 1fr))}.md\:grid-cols-4{grid-template-columns:repeat(4, minmax(0, 1fr))}.md\:flex-row{flex-direction:row}.md\:justify-start{justify-content:flex-start}.md\:gap-10{gap:2.5rem}.md\:p-24{padding:6rem}.md\:text-left{text-align:left}.md\:text-3xl{font-size:1.875rem;line-height:2.25rem}.md\:text-6xl{font-size:3.75rem;line-height:1}.md\:text-8xl{font-size:6rem;line-height:1}.md\:text-5xl{font-size:3rem;line-height:1}.md\:text-7xl{font-size:4.5rem;line-height:1}}@media (min-width: 1024px){.lg\:grid-cols-3{grid-template-columns:repeat(3, minmax(0, 1fr))}}</style></head>
+<body>
+    <!-- Background Elements -->
+    <div class="bg-particles">
+        <div class="particle" style="width: 300px; height: 300px; left: 10%; bottom: -300px; animation-delay: 0s;"></div>
+        <div class="particle" style="width: 200px; height: 200px; left: 80%; bottom: -200px; animation-delay: 5s;"></div>
+        <div class="particle" style="width: 150px; height: 150px; left: 40%; bottom: -150px; animation-delay: 2s;"></div>
+        <div class="particle" style="width: 400px; height: 400px; left: 60%; bottom: -400px; animation-delay: 8s;"></div>
+    </div>
+
+    <div class="min-h-screen flex flex-col items-center">
+        
+        <!-- Header Navigation -->
+        <header class="w-full max-w-7xl mx-auto px-6 py-4 flex items-center justify-between sticky top-0 z-50 bg-[#F9FAFB]/80 backdrop-blur-md border-b border-gray-100">
+            <div class="flex items-center gap-2 group cursor-pointer">
+                <div class="w-10 h-10 bg-[#10B981] rounded-xl flex items-center justify-center transform group-hover:rotate-12 transition-transform">
+                    <iconify-icon icon="lucide:layers" class="text-white text-2xl"><template shadowrootmode="open"><style data-style="data-style">:host{display:inline-block;vertical-align:0}span,svg{display:block}</style><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z"></path><path d="M2 12a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 12"></path><path d="M2 17a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 17"></path></g></svg></template></iconify-icon>
+                </div>
+                <span class="text-2xl font-extrabold tracking-tight text-[#10B981]">DEDOTTO<span class="text-[#1F2937]">.ai</span></span>
+            </div>
+            <nav class="hidden md:flex items-center gap-8">
+                <a href="#how-it-works" id="nav-how-link" class="font-semibold hover:text-[#10B981] transition-all relative after:content-[''] after:absolute after:w-0 after:h-0.5 after:bg-[#10B981] after:left-0 after:-bottom-1 hover:after:w-full after:transition-all">Come funziona</a>
+                <a href="#categories" id="nav-categories-link" class="font-semibold hover:text-[#10B981] transition-all relative after:content-[''] after:absolute after:w-0 after:h-0.5 after:bg-[#10B981] after:left-0 after:-bottom-1 hover:after:w-full after:transition-all">Detrazioni</a>
+                <a href="#faq" id="nav-faq-link" class="font-semibold hover:text-[#10B981] transition-all relative after:content-[''] after:absolute after:w-0 after:h-0.5 after:bg-[#10B981] after:left-0 after:-bottom-1 hover:after:w-full after:transition-all">FAQ</a>
+                <a href="#" id="nav-login-link" class="px-6 py-2.5 rounded-xl font-bold border-2 border-[#10B981] text-[#10B981] hover:bg-[#10B981] hover:text-white transform hover:scale-105 active:scale-95 transition-all">Accedi</a>
+            </nav>
+            <button class="md:hidden text-2xl">
+                <iconify-icon icon="lucide:menu"><template shadowrootmode="open"><style data-style="data-style">:host{display:inline-block;vertical-align:0}span,svg{display:block}</style><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 5h16M4 12h16M4 19h16"></path></svg></template></iconify-icon>
+            </button>
+        </header>
+
+        <!-- Hero Section -->
+        <section class="w-full max-w-7xl mx-auto px-6 pt-16 pb-32 flex flex-col md:flex-row items-center gap-16">
+            <div class="flex-1 space-y-10 text-center md:text-left">
+                <div class="inline-flex items-center gap-2 px-4 py-1.5 bg-[#10B981]/10 rounded-full border border-[#10B981]/20 animate-bounce">
+                    <span class="relative flex h-3 w-3">
+                        <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-[#10B981] opacity-75"></span>
+                        <span class="relative inline-flex rounded-full h-3 w-3 bg-[#10B981]"></span>
+                    </span>
+                    <span class="text-[#059669] text-sm font-bold uppercase tracking-wider">AI Live • Fiscal Year 2025</span>
+                </div>
+                
+                <h1 class="text-6xl md:text-8xl font-black leading-[1.05] tracking-tighter letter-wave">
+                    <span style="animation-delay: 0.1s">R</span><span style="animation-delay: 0.2s">e</span><span style="animation-delay: 0.3s">c</span><span style="animation-delay: 0.4s">u</span><span style="animation-delay: 0.5s">p</span><span style="animation-delay: 0.6s">e</span><span style="animation-delay: 0.7s">r</span><span style="animation-delay: 0.8s">a</span><br>
+                    <span class="text-gray-400 font-bold text-5xl md:text-6xl tracking-normal" style="animation-delay: 1s">le Tue</span> <br>
+                    <span class="text-animate-gradient inline-block mt-2">Detrazioni</span>
+                </h1>
+
+                <div class="space-y-6">
+                    <p class="text-2xl md:text-3xl text-[#F97316] font-bold flex items-center justify-center md:justify-start gap-3">
+                        <iconify-icon icon="lucide:trending-up" class="animate-pulse"><template shadowrootmode="open"><style data-style="data-style">:host{display:inline-block;vertical-align:0}span,svg{display:block}</style><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M16 7h6v6"></path><path d="m22 7l-8.5 8.5l-5-5L2 17"></path></g></svg></template></iconify-icon>
+                        400-800€ medi persi ogni anno 
+                    </p>
+                    <p class="text-[#6B7280] text-xl max-w-xl leading-relaxed">
+                        La burocrazia italiana è complessa, noi la rendiamo invisibile. Lascia che la nostra AI faccia il lavoro sporco per te.
+                    </p>
+                </div>
+
+                <div class="flex flex-col sm:flex-row gap-6">
+                    <a href="#" id="cta-hero-primary" class="cta-pulse ripple-btn group px-10 py-5 bg-[#F97316] text-white rounded-[2rem] font-black text-xl shadow-2xl shadow-orange-300 transform hover:scale-105 active:scale-95 transition-all text-center flex items-center justify-center gap-2">
+                        Inizia Gratis Ora
+                        <iconify-icon icon="lucide:arrow-right-circle" class="text-2xl group-hover:translate-x-1 transition-transform"><template shadowrootmode="open"><style data-style="data-style">:host{display:inline-block;vertical-align:0}span,svg{display:block}</style><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><path d="m12 16l4-4l-4-4m-4 4h8"></path></g></svg></template></iconify-icon>
+                    </a>
+                    <a href="#" id="cta-hero-secondary" class="px-10 py-5 bg-white text-gray-800 border-2 border-gray-100 rounded-[2rem] font-bold text-xl hover:bg-gray-50 transform hover:-translate-y-1 transition-all text-center inline-flex items-center justify-center gap-2">
+                        <iconify-icon icon="lucide:play-circle" class="text-2xl text-[#10B981]"><template shadowrootmode="open"><style data-style="data-style">:host{display:inline-block;vertical-align:0}span,svg{display:block}</style><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M9 9.003a1 1 0 0 1 1.517-.859l4.997 2.997a1 1 0 0 1 0 1.718l-4.997 2.997A1 1 0 0 1 9 14.996z"></path><circle cx="12" cy="12" r="10"></circle></g></svg></template></iconify-icon>
+                        Vedi Come
+                    </a>
+                </div>
+            </div>
+
+            <div class="flex-1 relative w-full">
+                <div class="absolute -inset-4 bg-gradient-to-r from-[#10B981]/20 to-[#F97316]/20 rounded-[3rem] blur-3xl animate-pulse"></div>
+                <div class="relative bg-white p-6 rounded-[3.5rem] shadow-[0_40px_100px_-20px_rgba(0,0,0,0.15)] border border-gray-100 overflow-hidden transform hover:rotate-2 transition-transform duration-700">
+                    <div class="absolute top-0 right-0 p-8">
+                         <iconify-icon icon="lucide:scan-face" class="text-5xl text-[#10B981] animate-pulse"><template shadowrootmode="open"><style data-style="data-style">:host{display:inline-block;vertical-align:0}span,svg{display:block}</style><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 7V5a2 2 0 0 1 2-2h2m10 0h2a2 2 0 0 1 2 2v2m0 10v2a2 2 0 0 1-2 2h-2M7 21H5a2 2 0 0 1-2-2v-2m5-3s1.5 2 4 2s4-2 4-2M9 9h.01M15 9h.01"></path></svg></template></iconify-icon>
+                    </div>
+                    <img src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?q=80&amp;w=2022&amp;auto=format&amp;fit=crop" alt="Analisi scontrini AI" class="w-full h-auto rounded-[2.5rem] object-cover aspect-[4/3] transform hover:scale-110 transition-transform duration-1000">
+                    
+                    <div class="absolute -bottom-8 -left-8 bg-white p-6 rounded-3xl shadow-2xl flex items-center gap-4 border border-gray-50 transform hover:translate-y-[-10px] transition-transform">
+                        <div class="w-14 h-14 bg-green-100 rounded-2xl flex items-center justify-center">
+                            <iconify-icon icon="lucide:zap" class="text-[#10B981] text-3xl"><template shadowrootmode="open"><style data-style="data-style">:host{display:inline-block;vertical-align:0}span,svg{display:block}</style><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 14a1 1 0 0 1-.78-1.63l9.9-10.2a.5.5 0 0 1 .86.46l-1.92 6.02A1 1 0 0 0 13 10h7a1 1 0 0 1 .78 1.63l-9.9 10.2a.5.5 0 0 1-.86-.46l1.92-6.02A1 1 0 0 0 11 14z"></path></svg></template></iconify-icon>
+                        </div>
+                        <div>
+                            <p class="text-sm text-gray-400 font-bold uppercase tracking-widest">Risparmio Oggi</p>
+                            <p class="text-3xl font-black text-[#1F2937]">+€427,50</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- How it Works with Flip Animation & Connection Line -->
+        <section id="how-it-works" class="w-full bg-white py-32 relative overflow-hidden">
+            <div class="max-w-7xl mx-auto px-6 relative">
+                <div class="connection-line hidden md:block" id="step-line"></div>
+                <div class="text-center mb-24">
+                    <h2 class="text-4xl md:text-6xl font-black text-[#1F2937] mb-6">Il Futuro del Rimborso</h2>
+                    <p class="text-xl text-gray-500 max-w-2xl mx-auto">Un sistema fluido che lavora per te mentre ti godi il caffè.</p>
+                </div>
+                
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-16 perspective-1000">
+                    <!-- Step 1 -->
+                    <div class="card-flip-reveal group visible" style="transition-delay: 0.1s">
+                        <div class="relative p-10 bg-gray-50 rounded-[3rem] border-2 border-transparent hover:border-[#10B981]/30 transition-all duration-500 hover:shadow-2xl hover:bg-white text-center">
+                            <div class="w-24 h-24 bg-white rounded-3xl flex items-center justify-center mx-auto mb-8 shadow-xl transform group-hover:rotate-[360deg] transition-transform duration-1000">
+                                <iconify-icon icon="lucide:camera" class="text-4xl text-[#10B981]"><template shadowrootmode="open"><style data-style="data-style">:host{display:inline-block;vertical-align:0}span,svg{display:block}</style><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M13.997 4a2 2 0 0 1 1.76 1.05l.486.9A2 2 0 0 0 18.003 7H20a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V9a2 2 0 0 1 2-2h1.997a2 2 0 0 0 1.759-1.048l.489-.904A2 2 0 0 1 10.004 4z"></path><circle cx="12" cy="13" r="3"></circle></g></svg></template></iconify-icon>
+                            </div>
+                            <div class="absolute top-6 left-1/2 -translate-x-1/2 text-8xl font-black text-gray-100 -z-10 select-none">01</div>
+                            <h3 class="text-2xl font-black mb-4">Scatta o Carica</h3>
+                            <p class="text-gray-500 leading-relaxed">Scontrini cartacei o fatture PDF. Basta un clic e il caricamento è istantaneo.</p>
+                        </div>
+                    </div>
+                    <!-- Step 2 -->
+                    <div class="card-flip-reveal group visible" style="transition-delay: 0.3s">
+                        <div class="relative p-10 bg-gray-50 rounded-[3rem] border-2 border-transparent hover:border-[#F97316]/30 transition-all duration-500 hover:shadow-2xl hover:bg-white text-center">
+                            <div class="w-24 h-24 bg-white rounded-3xl flex items-center justify-center mx-auto mb-8 shadow-xl transform group-hover:scale-110 transition-transform">
+                                <iconify-icon icon="lucide:cpu" class="text-4xl text-[#F97316] animate-pulse"><template shadowrootmode="open"><style data-style="data-style">:host{display:inline-block;vertical-align:0}span,svg{display:block}</style><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M12 20v2m0-20v2m5 16v2m0-20v2M2 12h2m-2 5h2M2 7h2m16 5h2m-2 5h2M20 7h2M7 20v2M7 2v2"></path><rect width="16" height="16" x="4" y="4" rx="2"></rect><rect width="8" height="8" x="8" y="8" rx="1"></rect></g></svg></template></iconify-icon>
+                            </div>
+                            <div class="absolute top-6 left-1/2 -translate-x-1/2 text-8xl font-black text-gray-100 -z-10 select-none">02</div>
+                            <h3 class="text-2xl font-black mb-4">Analisi AI</h3>
+                            <p class="text-gray-500 leading-relaxed">La nostra AI neurale cataloga ogni spesa verificando l'eligibilità fiscale in tempo reale.</p>
+                        </div>
+                    </div>
+                    <!-- Step 3 -->
+                    <div class="card-flip-reveal group visible" style="transition-delay: 0.5s">
+                        <div class="relative p-10 bg-gray-50 rounded-[3rem] border-2 border-transparent hover:border-[#10B981]/30 transition-all duration-500 hover:shadow-2xl hover:bg-white text-center">
+                            <div class="w-24 h-24 bg-white rounded-3xl flex items-center justify-center mx-auto mb-8 shadow-xl transform group-hover:rotate-[-12deg] transition-transform">
+                                <iconify-icon icon="lucide:file-check-2" class="text-4xl text-[#10B981]"><template shadowrootmode="open"><style data-style="data-style">:host{display:inline-block;vertical-align:0}span,svg{display:block}</style><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M4 22h14a2 2 0 0 0 2-2V7l-5-5H6a2 2 0 0 0-2 2v4"></path><path d="M14 2v4a2 2 0 0 0 2 2h4M3 15l2 2l4-4"></path></g></svg></template></iconify-icon>
+                            </div>
+                            <div class="absolute top-6 left-1/2 -translate-x-1/2 text-8xl font-black text-gray-100 -z-10 select-none">03</div>
+                            <h3 class="text-2xl font-black mb-4">Pratica Pronta</h3>
+                            <p class="text-gray-500 leading-relaxed">Report PDF certificato e pronto per il 730. Nessun errore, massimo risparmio garantito.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Stats Section with Counter -->
+        <section class="w-full bg-[#10B981] py-32 text-white relative overflow-hidden">
+            <div class="absolute inset-0 opacity-10">
+                <div class="absolute inset-0 bg-[radial-gradient(circle_at_center,_var(--tw-gradient-stops))] from-white via-transparent to-transparent animate-pulse"></div>
+            </div>
+            <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-3 gap-20 text-center relative z-10">
+                <div class="space-y-4">
+                    <p class="text-7xl font-black tracking-tighter counter-value" data-target="15000">15.000</p>
+                    <p class="text-green-100 font-bold uppercase tracking-widest text-lg">Utenti Attivi</p>
+                </div>
+                <div class="space-y-4">
+                    <div class="flex items-center justify-center">
+                        <span class="text-4xl font-black">€</span>
+                        <p class="text-7xl font-black tracking-tighter counter-value" data-target="2400000">2.400.000</p>
+                    </div>
+                    <p class="text-green-100 font-bold uppercase tracking-widest text-lg">Recuperati nel 2024</p>
+                </div>
+                <div class="space-y-4">
+                    <div class="flex items-center justify-center">
+                        <p class="text-7xl font-black tracking-tighter counter-value" data-target="98.5" data-float="true">98.5</p>
+                        <span class="text-4xl font-black">%</span>
+                    </div>
+                    <p class="text-green-100 font-bold uppercase tracking-widest text-lg">Accuratezza AI</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Categories Grid with Floating Icons -->
+        <section id="categories" class="w-full py-32 bg-[#F9FAFB]">
+            <div class="max-w-7xl mx-auto px-6">
+                <div class="flex flex-col md:flex-row justify-between items-end gap-10 mb-20">
+                    <div class="space-y-4">
+                        <h2 class="text-4xl md:text-5xl font-black text-[#1F2937]">Ogni centesimo conta</h2>
+                        <p class="text-xl text-gray-500 max-w-xl">Scopri le categorie che possono farti risparmiare migliaia di euro ogni anno.</p>
+                    </div>
+                    <a href="#" id="view-all-cats" class="group text-[#10B981] font-black text-xl flex items-center gap-3 hover:gap-5 transition-all">
+                        Esplora tutto
+                        <iconify-icon icon="lucide:arrow-right-circle" class="text-3xl"><template shadowrootmode="open"><style data-style="data-style">:host{display:inline-block;vertical-align:0}span,svg{display:block}</style><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><path d="m12 16l4-4l-4-4m-4 4h8"></path></g></svg></template></iconify-icon>
+                    </a>
+                </div>
+                <div class="grid grid-cols-2 lg:grid-cols-3 gap-6 md:gap-10">
+                    <!-- Medicine -->
+                    <div class="bg-white p-10 rounded-[2.5rem] border border-gray-100 hover:shadow-[0_20px_60px_-15px_rgba(239,68,68,0.2)] hover:-translate-y-3 transition-all group overflow-hidden">
+                        <div class="w-16 h-16 bg-red-50 rounded-2xl flex items-center justify-center mb-8 rotate-slow group-hover:scale-110 transition-transform">
+                            <iconify-icon icon="lucide:pill" class="text-4xl text-red-500"><template shadowrootmode="open"><style data-style="data-style">:host{display:inline-block;vertical-align:0}span,svg{display:block}</style><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m10.5 20.5l10-10a4.95 4.95 0 1 0-7-7l-10 10a4.95 4.95 0 1 0 7 7m-2-12l7 7"></path></svg></template></iconify-icon>
+                        </div>
+                        <h4 class="font-black text-2xl mb-2">Spese Mediche</h4>
+                        <p class="text-gray-400">Farmaci, specialisti, ticket</p>
+                        <div class="mt-6 h-1 w-0 bg-red-500 group-hover:w-full transition-all duration-500"></div>
+                    </div>
+                    <!-- Renovation -->
+                    <div class="bg-white p-10 rounded-[2.5rem] border border-gray-100 hover:shadow-[0_20px_60px_-15px_rgba(59,130,246,0.2)] hover:-translate-y-3 transition-all group overflow-hidden">
+                        <div class="w-16 h-16 bg-blue-50 rounded-2xl flex items-center justify-center mb-8 rotate-slow group-hover:scale-110 transition-transform">
+                            <iconify-icon icon="lucide:home" class="text-4xl text-blue-500"><template shadowrootmode="open"><style data-style="data-style">:host{display:inline-block;vertical-align:0}span,svg{display:block}</style><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8"></path><path d="M3 10a2 2 0 0 1 .709-1.528l7-6a2 2 0 0 1 2.582 0l7 6A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path></g></svg></template></iconify-icon>
+                        </div>
+                        <h4 class="font-black text-2xl mb-2">Ristrutturazioni</h4>
+                        <p class="text-gray-400">Bonus 50%, 65%, mobili</p>
+                        <div class="mt-6 h-1 w-0 bg-blue-500 group-hover:w-full transition-all duration-500"></div>
+                    </div>
+                    <!-- Childcare -->
+                    <div class="bg-white p-10 rounded-[2.5rem] border border-gray-100 hover:shadow-[0_20px_60px_-15px_rgba(249,115,22,0.2)] hover:-translate-y-3 transition-all group overflow-hidden">
+                        <div class="w-16 h-16 bg-orange-50 rounded-2xl flex items-center justify-center mb-8 rotate-slow group-hover:scale-110 transition-transform">
+                            <iconify-icon icon="lucide:baby" class="text-4xl text-orange-500"><template shadowrootmode="open"><style data-style="data-style">:host{display:inline-block;vertical-align:0}span,svg{display:block}</style><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M10 16c.5.3 1.2.5 2 .5s1.5-.2 2-.5m1-4h.01"></path><path d="M19.38 6.813A9 9 0 0 1 20.8 10.2a2 2 0 0 1 0 3.6a9 9 0 0 1-17.6 0a2 2 0 0 1 0-3.6A9 9 0 0 1 12 3c2 0 3.5 1.1 3.5 2.5s-.9 2.5-2 2.5c-.8 0-1.5-.4-1.5-1m-3 5h.01"></path></g></svg></template></iconify-icon>
+                        </div>
+                        <h4 class="font-black text-2xl mb-2">Asilo e Figli</h4>
+                        <p class="text-gray-400">Rette scolastiche, sport</p>
+                        <div class="mt-6 h-1 w-0 bg-orange-500 group-hover:w-full transition-all duration-500"></div>
+                    </div>
+                    <!-- Fitness -->
+                    <div class="bg-white p-10 rounded-[2.5rem] border border-gray-100 hover:shadow-[0_20px_60px_-15px_rgba(16,185,129,0.2)] hover:-translate-y-3 transition-all group overflow-hidden">
+                        <div class="w-16 h-16 bg-green-50 rounded-2xl flex items-center justify-center mb-8 rotate-slow group-hover:scale-110 transition-transform">
+                            <iconify-icon icon="lucide:dumbbell" class="text-4xl text-green-500"><template shadowrootmode="open"><style data-style="data-style">:host{display:inline-block;vertical-align:0}span,svg{display:block}</style><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.596 12.768a2 2 0 1 0 2.829-2.829l-1.768-1.767a2 2 0 0 0 2.828-2.829l-2.828-2.828a2 2 0 0 0-2.829 2.828l-1.767-1.768a2 2 0 1 0-2.829 2.829zM2.5 21.5l1.4-1.4M20.1 3.9l1.4-1.4M5.343 21.485a2 2 0 1 0 2.829-2.828l1.767 1.768a2 2 0 1 0 2.829-2.829l-6.364-6.364a2 2 0 1 0-2.829 2.829l1.768 1.767a2 2 0 0 0-2.828 2.829zM9.6 14.4l4.8-4.8"></path></svg></template></iconify-icon>
+                        </div>
+                        <h4 class="font-black text-2xl mb-2">Sport &amp; Fitness</h4>
+                        <p class="text-gray-400">Abbonamenti palestra under 18</p>
+                        <div class="mt-6 h-1 w-0 bg-green-500 group-hover:w-full transition-all duration-500"></div>
+                    </div>
+                    <!-- Books -->
+                    <div class="bg-white p-10 rounded-[2.5rem] border border-gray-100 hover:shadow-[0_20px_60px_-15px_rgba(168,85,247,0.2)] hover:-translate-y-3 transition-all group overflow-hidden">
+                        <div class="w-16 h-16 bg-purple-50 rounded-2xl flex items-center justify-center mb-8 rotate-slow group-hover:scale-110 transition-transform">
+                            <iconify-icon icon="lucide:book-open" class="text-4xl text-purple-500"><template shadowrootmode="open"><style data-style="data-style">:host{display:inline-block;vertical-align:0}span,svg{display:block}</style><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 7v14m-9-3a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4a4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3a3 3 0 0 0-3-3z"></path></svg></template></iconify-icon>
+                        </div>
+                        <h4 class="font-black text-2xl mb-2">Istruzione</h4>
+                        <p class="text-gray-400">Università, master, corsi</p>
+                        <div class="mt-6 h-1 w-0 bg-purple-500 group-hover:w-full transition-all duration-500"></div>
+                    </div>
+                    <!-- Transport -->
+                    <div class="bg-white p-10 rounded-[2.5rem] border border-gray-100 hover:shadow-[0_20px_60px_-15px_rgba(20,184,166,0.2)] hover:-translate-y-3 transition-all group overflow-hidden">
+                        <div class="w-16 h-16 bg-teal-50 rounded-2xl flex items-center justify-center mb-8 rotate-slow group-hover:scale-110 transition-transform">
+                            <iconify-icon icon="lucide:bus" class="text-4xl text-teal-500"><template shadowrootmode="open"><style data-style="data-style">:host{display:inline-block;vertical-align:0}span,svg{display:block}</style><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M8 6v6m7-6v6M2 12h19.6M18 18h3s.5-1.7.8-2.8c.1-.4.2-.8.2-1.2s-.1-.8-.2-1.2l-1.4-5C20.1 6.8 19.1 6 18 6H4a2 2 0 0 0-2 2v10h3"></path><circle cx="7" cy="18" r="2"></circle><path d="M9 18h5"></path><circle cx="16" cy="18" r="2"></circle></g></svg></template></iconify-icon>
+                        </div>
+                        <h4 class="font-black text-2xl mb-2">Trasporti</h4>
+                        <p class="text-gray-400">Abbonamenti mezzi pubblici</p>
+                        <div class="mt-6 h-1 w-0 bg-teal-500 group-hover:w-full transition-all duration-500"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ with Ripple & Chevron Rotation -->
+        <section id="faq" class="w-full py-32 bg-white">
+            <div class="max-w-4xl mx-auto px-6">
+                <div class="text-center mb-20">
+                    <h2 class="text-4xl md:text-5xl font-black mb-6">Domande Frequenti</h2>
+                    <p class="text-xl text-gray-500">Chiarezza, sicurezza e trasparenza al primo posto.</p>
+                </div>
+                <div class="space-y-6">
+                    <details class="faq-item group bg-gray-50 p-8 rounded-[2rem] cursor-pointer hover:bg-white hover:shadow-xl transition-all border border-transparent hover:border-gray-100 ripple-btn">
+                        <summary class="flex items-center justify-between font-black text-xl list-none">
+                            <span>È sicuro caricare i miei dati sensibili?</span>
+                            <iconify-icon icon="lucide:chevron-down" class="text-2xl text-[#10B981] transition-transform duration-500"><template shadowrootmode="open"><style data-style="data-style">:host{display:inline-block;vertical-align:0}span,svg{display:block}</style><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m6 9l6 6l6-6"></path></svg></template></iconify-icon>
+                        </summary>
+                        <div class="mt-6 text-gray-600 leading-relaxed text-lg">
+                            Assolutamente sì. Utilizziamo crittografia AES-256 a livello militare. I tuoi documenti vengono analizzati dall'AI in un ambiente isolato e i dati vengono eliminati dopo la generazione del report se lo desideri.
+                        </div>
+                    </details>
+                    <details class="faq-item group bg-gray-50 p-8 rounded-[2rem] cursor-pointer hover:bg-white hover:shadow-xl transition-all border border-transparent hover:border-gray-100 ripple-btn">
+                        <summary class="flex items-center justify-between font-black text-xl list-none">
+                            <span>Cosa succede se l'AI sbaglia categoria?</span>
+                            <iconify-icon icon="lucide:chevron-down" class="text-2xl text-[#10B981] transition-transform duration-500"><template shadowrootmode="open"><style data-style="data-style">:host{display:inline-block;vertical-align:0}span,svg{display:block}</style><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m6 9l6 6l6-6"></path></svg></template></iconify-icon>
+                        </summary>
+                        <div class="mt-6 text-gray-600 leading-relaxed text-lg">
+                            Puoi sempre revisionare e modificare manualmente ogni spesa prima della chiusura della pratica. L'AI apprende dalle tue correzioni per diventare sempre più precisa.
+                        </div>
+                    </details>
+                    <details class="faq-item group bg-gray-50 p-8 rounded-[2rem] cursor-pointer hover:bg-white hover:shadow-xl transition-all border border-transparent hover:border-gray-100 ripple-btn">
+                        <summary class="flex items-center justify-between font-black text-xl list-none">
+                            <span>Posso scaricare il report in formato 730?</span>
+                            <iconify-icon icon="lucide:chevron-down" class="text-2xl text-[#10B981] transition-transform duration-500"><template shadowrootmode="open"><style data-style="data-style">:host{display:inline-block;vertical-align:0}span,svg{display:block}</style><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m6 9l6 6l6-6"></path></svg></template></iconify-icon>
+                        </summary>
+                        <div class="mt-6 text-gray-600 leading-relaxed text-lg">
+                            Sì, generiamo un fascicolo ordinato e riepilogativo con i codici spesa pronti per la compilazione del quadro E del modello 730 o Redditi PF.
+                        </div>
+                    </details>
+                </div>
+            </div>
+        </section>
+
+        <!-- Final CTA with Extreme Pulsing -->
+        <section class="w-full max-w-6xl mx-auto px-6 mb-32">
+            <div class="relative bg-[#1F2937] rounded-[4rem] p-12 md:p-24 text-center overflow-hidden">
+                <div class="absolute -top-24 -right-24 w-64 h-64 bg-[#F97316] rounded-full blur-[100px] opacity-20 animate-pulse"></div>
+                <div class="absolute -bottom-24 -left-24 w-64 h-64 bg-[#10B981] rounded-full blur-[100px] opacity-20 animate-pulse"></div>
+                
+                <div class="relative z-10 space-y-10">
+                    <h2 class="text-4xl md:text-7xl font-black text-white leading-tight">Smetti di regalare <br> i tuoi soldi.</h2>
+                    <p class="text-2xl text-gray-400 max-w-2xl mx-auto">Unisciti a oltre 15.000 italiani che hanno già recuperato la propria quota di tasse.</p>
+                    <div class="flex justify-center">
+                        <a href="#" id="cta-bottom-primary" class="cta-pulse px-16 py-6 bg-[#F97316] text-white rounded-[2.5rem] font-black text-2xl shadow-2xl shadow-orange-500/50 transform hover:scale-110 active:scale-95 transition-all inline-flex items-center gap-4">
+                            Inizia Ora Gratis
+                            <iconify-icon icon="lucide:sparkles" class="text-3xl"><template shadowrootmode="open"><style data-style="data-style">:host{display:inline-block;vertical-align:0}span,svg{display:block}</style><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594zM20 2v4m2-2h-4"></path><circle cx="4" cy="20" r="2"></circle></g></svg></template></iconify-icon>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="w-full bg-white border-t border-gray-100 py-20 text-gray-600">
+            <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-4 gap-20">
+                <div class="col-span-1 md:col-span-2 space-y-8">
+                    <div class="flex items-center gap-2">
+                        <div class="w-10 h-10 bg-[#10B981] rounded-xl flex items-center justify-center">
+                            <iconify-icon icon="lucide:layers" class="text-white text-2xl"><template shadowrootmode="open"><style data-style="data-style">:host{display:inline-block;vertical-align:0}span,svg{display:block}</style><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z"></path><path d="M2 12a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 12"></path><path d="M2 17a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 17"></path></g></svg></template></iconify-icon>
+                        </div>
+                        <span class="text-3xl font-extrabold tracking-tight text-[#1F2937]">DEDOTTO<span class="text-[#10B981]">.ai</span></span>
+                    </div>
+                    <p class="max-w-md text-xl leading-relaxed">
+                        La missione di DEDOTTO.ai è rendere la fiscalità italiana democratica, automatizzata e senza stress per tutti.
+                    </p>
+                    <div class="flex gap-6">
+                        <a href="#" class="w-14 h-14 rounded-2xl bg-gray-50 flex items-center justify-center hover:bg-[#10B981] hover:text-white transition-all text-2xl">
+                            <iconify-icon icon="brandico:facebook"><template shadowrootmode="open"><style data-style="data-style">:host{display:inline-block;vertical-align:0}span,svg{display:block}</style><svg xmlns="http://www.w3.org/2000/svg" width="0.49em" height="1em" viewBox="0 0 486.037 1000"><path fill="currentColor" d="M124.074 1000V530.771H0V361.826h124.074V217.525C124.074 104.132 197.365 0 366.243 0C434.619 0 485.18 6.555 485.18 6.555l-3.984 157.766s-51.564-.502-107.833-.502c-60.9 0-70.657 28.065-70.657 74.646v123.361h183.331l-7.977 168.945H302.706V1000z"></path></svg></template></iconify-icon>
+                        </a>
+                        <a href="#" class="w-14 h-14 rounded-2xl bg-gray-50 flex items-center justify-center hover:bg-[#10B981] hover:text-white transition-all text-2xl">
+                            <iconify-icon icon="brandico:instagram"><template shadowrootmode="open"><style data-style="data-style">:host{display:inline-block;vertical-align:0}span,svg{display:block}</style><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 1000 1000"><path fill="currentColor" d="M749.359 1.095H250.643c-137.4 0-249.186 111.41-249.186 248.348v501.11c0 136.929 111.786 248.351 249.186 248.351h498.716c137.4 0 249.183-111.423 249.183-248.351V249.442c0-136.937-111.783-248.346-249.183-248.346zm156.895 749.456c0 86.214-70.38 156.368-156.894 156.368H250.644c-86.514 0-156.895-70.154-156.895-156.368V426.903h197.146c-14.393 30.443-22.488 64.404-22.488 100.218c0 130.083 106.18 235.897 236.696 235.897c130.513 0 236.695-105.814 236.695-235.897c0-35.814-8.094-69.776-22.49-100.218h186.945v323.648zM406.845 527.123c0-53.99 44.077-97.923 98.259-97.923c54.184 0 98.258 43.934 98.258 97.923c0 54.001-44.074 97.926-98.258 97.926c-54.181-.001-98.259-43.925-98.259-97.926m499.409-192.199H642.08c-38.701-27.468-85.954-43.695-136.976-43.695s-98.281 16.227-136.973 43.695H93.749v-85.481c0-86.223 70.381-156.367 156.895-156.367H749.36c86.514 0 156.894 70.144 156.894 156.367zM806.248 148.861h-85.55c-15.232 0-27.687 12.418-27.687 27.594v85.266c0 15.175 12.454 27.594 27.687 27.594h85.55c15.231 0 27.687-12.419 27.687-27.594v-85.266c0-15.176-12.455-27.594-27.687-27.594"></path></svg></template></iconify-icon>
+                        </a>
+                        <a href="#" class="w-14 h-14 rounded-2xl bg-gray-50 flex items-center justify-center hover:bg-[#10B981] hover:text-white transition-all text-2xl">
+                            <iconify-icon icon="brandico:linkedin"><template shadowrootmode="open"><style data-style="data-style">:host{display:inline-block;vertical-align:0}span,svg{display:block}</style><svg xmlns="http://www.w3.org/2000/svg" width="1.05em" height="1em" viewBox="0 0 1046.16 1000"><path fill="currentColor" d="M237.485 1000V325.301H13.229V1000zM125.386 233.127c78.202 0 126.879-51.809 126.879-116.553C250.808 50.37 203.591-.001 126.87-.001C50.161-.001-.002 50.371-.002 116.574c0 64.747 48.665 116.553 123.924 116.553h1.457zM361.61 1000h224.256V623.215c0-20.165 1.457-40.309 7.379-54.724c16.212-40.289 53.111-82.017 115.06-82.017c81.149 0 113.613 61.872 113.613 152.572v360.949h224.242V613.129c0-207.241-110.636-303.668-258.183-303.668c-120.977 0-174.094 67.622-203.603 113.679h1.497v-97.853H361.615c2.943 63.31 0 674.699 0 674.699z"></path></svg></template></iconify-icon>
+                        </a>
+                    </div>
+                </div>
+                <div>
+                    <h5 class="text-[#1F2937] font-black mb-8 uppercase tracking-widest">Risorse</h5>
+                    <ul class="space-y-4 text-lg">
+                        <li><a href="#" id="footer-link-home" class="hover:text-[#10B981] transition-colors">Dashboard</a></li>
+                        <li><a href="#" id="footer-link-about" class="hover:text-[#10B981] transition-colors">Chi Siamo</a></li>
+                        <li><a href="#" id="footer-link-pricing" class="hover:text-[#10B981] transition-colors">Piani &amp; Prezzi</a></li>
+                        <li><a href="#" id="footer-link-contact" class="hover:text-[#10B981] transition-colors">Supporto 24/7</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h5 class="text-[#1F2937] font-black mb-8 uppercase tracking-widest">Legal</h5>
+                    <ul class="space-y-4 text-lg">
+                        <li><a href="#" id="footer-link-privacy" class="hover:text-[#10B981] transition-colors">Privacy Policy</a></li>
+                        <li><a href="#" id="footer-link-terms" class="hover:text-[#10B981] transition-colors">Termini Servizio</a></li>
+                        <li><a href="#" id="footer-link-cookie" class="hover:text-[#10B981] transition-colors">Cookie Policy</a></li>
+                        <li><a href="#" id="footer-link-gdpr" class="hover:text-[#10B981] transition-colors">Compliance GDPR</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="max-w-7xl mx-auto px-6 mt-20 pt-10 border-t border-gray-100 text-center text-sm font-medium opacity-50">
+                <p>© 2025 DEDOTTO AI S.r.l. • Made with ❤️ in Milano • P.IVA 0123456789</p>
+            </div>
+        </footer>
+    </div>
+
+    <script>
+        // Scroll reveal logic for How It Works
+        const observerOptions = {
+            threshold: 0.2
+        };
+
+        const revealObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                    if (entry.target.parentElement.id === 'how-it-works') {
+                         document.getElementById('step-line').style.width = '100%';
+                    }
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.card-flip-reveal').forEach(el => revealObserver.observe(el));
+
+        // Counter Logic
+        const counterObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    const el = entry.target;
+                    const target = parseFloat(el.getAttribute('data-target'));
+                    const isFloat = el.getAttribute('data-float') === 'true';
+                    let current = 0;
+                    const duration = 2000;
+                    const stepTime = 20;
+                    const steps = duration / stepTime;
+                    const increment = target / steps;
+
+                    const timer = setInterval(() => {
+                        current += increment;
+                        if (current >= target) {
+                            el.textContent = isFloat ? target.toFixed(1) : Math.floor(target).toLocaleString();
+                            clearInterval(timer);
+                        } else {
+                            el.textContent = isFloat ? current.toFixed(1) : Math.floor(current).toLocaleString();
+                        }
+                    }, stepTime);
+                    counterObserver.unobserve(el);
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.counter-value').forEach(el => counterObserver.observe(el));
+    </script>
+
+<script defer="" type="module">
+          // Error tracking for preview
+          window.addEventListener('error', function(event) {
+            if (window.__SUPERDESIGN_PREVIEW__) {
+              // Extract full stack trace from error object
+              const error = event.error;
+              let stack = null;
+              let name = 'Error';
+
+              if (error && typeof error === 'object') {
+                stack = error.stack || null;
+                name = error.name || 'Error';
+              }
+
+              window.__SUPERDESIGN_PREVIEW__.sendMessage('error', {
+                message: event.message,
+                filename: event.filename,
+                lineno: event.lineno,
+                colno: event.colno,
+                name: name,
+                stack: stack
+              });
+            }
+          });
+
+          // Track unhandled promise rejections
+          window.addEventListener('unhandledrejection', function(event) {
+            console.error('[SuperDesign Preview] Unhandled rejection:', event.reason);
+            if (window.__SUPERDESIGN_PREVIEW__) {
+              const reason = event.reason;
+              let stack = null;
+              let name = 'UnhandledRejection';
+              let message = String(reason);
+
+              // Extract stack and name if reason is an Error object
+              if (reason && typeof reason === 'object') {
+                stack = reason.stack || null;
+                name = reason.name || 'UnhandledRejection';
+                message = reason.message || String(reason);
+              }
+
+              window.__SUPERDESIGN_PREVIEW__.sendMessage('unhandled-rejection', {
+                reason: message,
+                name: name,
+                stack: stack
+              });
+            }
+          });
+        </script>
+<script defer="" type="module">
+          // Visual Edit - React Grab Integration (Simplified)
+          (async function initVisualEdit() {
+            try {
+              const { init } = await import('https://esm.sh/react-grab@latest/core');
+
+              let api = null;
+              let isActive = false;
+
+              // Helper: Get minimal element data for display
+              function getElementSelector(element) {
+                let selector = element.tagName.toLowerCase();
+                if (element.id) {
+                  selector += '#' + element.id;
+                } else if (element.className && typeof element.className === 'string') {
+                  const firstClass = element.className.trim().split(/\s+/)[0];
+                  if (firstClass) selector += '.' + firstClass;
+                }
+                return selector;
+              }
+
+              // Helper: Get element HTML (truncated)
+              function getElementHtml(element) {
+                const clone = element.cloneNode(true);
+                clone.querySelectorAll('script, style').forEach(el => el.remove());
+                let html = clone.outerHTML;
+                return html.length > 3000 ? html.substring(0, 3000) + '<!-- truncated -->' : html;
+              }
+
+              // Initialize react-grab
+              function initReactGrab() {
+                if (api) return;
+
+                api = init({
+                  // Prevent clipboard copy by returning empty string
+                  getContent: function() { return ''; },
+                  theme: {
+                    enabled: true,
+                    hue: 217,
+                    elementLabel: { enabled: false },
+                    toolbar: { enabled: false },
+                    grabbedBoxes: { enabled: false }, // Disable "copied" label
+                  },
+                  onElementSelect: function(element) {
+                    console.log('[VisualEdit] Element selected');
+
+                    const rect = element.getBoundingClientRect();
+                    const elementData = {
+                      selector: getElementSelector(element),
+                      html: getElementHtml(element),
+                      position: {
+                        top: rect.top,
+                        left: rect.left,
+                        width: rect.width,
+                        height: rect.height,
+                        bottom: rect.bottom,
+                        right: rect.right,
+                      },
+                    };
+
+                    window.parent.postMessage({
+                      type: 'VISUAL_EDIT_ELEMENT_SELECTED',
+                      elementData: elementData,
+                    }, '*');
+
+                    // Deactivate after selection
+                    setTimeout(function() {
+                      if (api && api.deactivate) api.deactivate();
+                      isActive = false;
+                    }, 50);
+                  },
+                });
+                console.log('[VisualEdit] Initialized');
+              }
+
+              // Listen for commands from parent window
+              window.addEventListener('message', function(event) {
+                if (event.source !== window.parent) return;
+
+                var type = (event.data || {}).type;
+
+                if (type === 'VISUAL_EDIT_ACTIVATE') {
+                  initReactGrab();
+                  if (api && api.activate) {
+                    api.activate();
+                    isActive = true;
+                    window.parent.postMessage({ type: 'VISUAL_EDIT_ACTIVATED' }, '*');
+                  }
+                }
+
+                if (type === 'VISUAL_EDIT_DEACTIVATE') {
+                  if (api && api.deactivate) api.deactivate();
+                  isActive = false;
+                  window.parent.postMessage({ type: 'VISUAL_EDIT_DEACTIVATED' }, '*');
+                }
+              });
+
+              window.parent.postMessage({ type: 'VISUAL_EDIT_READY' }, '*');
+              console.log('[VisualEdit] Ready');
+
+            } catch (error) {
+              console.warn('[VisualEdit] Failed:', error);
+              window.parent.postMessage({
+                type: 'VISUAL_EDIT_ERROR',
+                error: error.message,
+              }, '*');
+            }
+          })();
+        </script>
+
+</body></html>
